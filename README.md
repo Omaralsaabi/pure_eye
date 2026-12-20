@@ -31,25 +31,40 @@ video frame ─► person detector ─► position tracker ────► per-t
 Video scores use smoothing: whole-video for Quality, past frames only for Live and Lite.
 \* measured with the detector at 640 px; expect less at 416 px.
 
-ONNX files for the browser are produced in `web/models/` (`scripts/export_onnx.py`);
-`web/demo.html` is a reference pipeline for measuring speed in a real browser.
+## Model weights
 
-### See it work
+On Hugging Face, each with ONNX files, PyTorch classifier weights and a short example script:
 
-Blur every woman in a video file (writes `blurred.mp4`, `compare.mp4` and `boxes.mp4` to `runs/demo_blur/`):
+- **Quality:** [OmarAlsaabi/pure-eye-quality](https://huggingface.co/OmarAlsaabi/pure-eye-quality)
+- **Live:** [OmarAlsaabi/pure-eye-live](https://huggingface.co/OmarAlsaabi/pure-eye-live)
+- **Lite:** [OmarAlsaabi/pure-eye-lite](https://huggingface.co/OmarAlsaabi/pure-eye-lite)
+
+## See it work
+
+**Live**, in Chrome or Edge, from a webcam, a shared tab or a video file. Nothing leaves the computer.
+Download the models you want to try (Quality is the page's default), then start the page:
 
 ```bash
-uv run python scripts/blur_video.py path/to/video.mp4
-```
-
-Live, in Chrome or Edge, from a webcam, a shared tab or a video file. Nothing leaves the computer:
-
-```bash
+uvx hf download OmarAlsaabi/pure-eye-quality --include "*.onnx" --local-dir web/models
+uvx hf download OmarAlsaabi/pure-eye-live --include "*.onnx" --local-dir web/models
+uvx hf download OmarAlsaabi/pure-eye-lite --include "*.onnx" --local-dir web/models
+npm ci --prefix web
 python3 web/serve.py
 ```
 
-then open <http://localhost:8765/live.html>. The "Street clip" button needs a video at `web/samples/street.webm`;
+Open <http://localhost:8765/live.html>. The "Street clip" button needs a video at `web/samples/street.webm`;
 we used [this CC0 clip](https://commons.wikimedia.org/wiki/File:DiagonalCrosswalkYongeDundas.webm).
+
+**A video file:** blur every woman in it (writes `blurred.mp4`, `compare.mp4` and `boxes.mp4` to `runs/demo_blur/`; needs ffmpeg):
+
+```bash
+uv sync
+git clone https://github.com/Peterande/D-FINE third_party/D-FINE
+git -C third_party/D-FINE checkout c09540b
+curl -L --create-dirs -o models/dfine/dfine_s_obj2coco.pth https://github.com/Peterande/storage/releases/download/dfinev1.0/dfine_s_obj2coco.pth
+uvx hf download OmarAlsaabi/pure-eye-quality --include "*.pt" --local-dir models/pure_eye
+uv run python scripts/blur_video.py path/to/video.mp4
+```
 
 ## Benchmarks
 
@@ -58,48 +73,6 @@ we used [this CC0 clip](https://commons.wikimedia.org/wiki/File:DiagonalCrosswal
 | 1 | Open Images V7 val (821) / test (2,610), gender-verified images | Still images: per-class precision, recall, AP50; slices by size, occlusion, drawings |
 | 2 | PersonPath22 test subset (37 videos, dev/test halves) + our per-track gender labels | Video: frame- and track-level precision/recall, online vs offline smoothing, label flips |
 | Speed | ONNX Runtime Web 1.31 (WebGPU / WASM) in Chromium; PyTorch on Apple M4 | Latency per model and end to end; model size |
-
-## Reproduce
-
-There is no one-command setup. These inputs were downloaded by hand and must be in place first:
-
-| Put in | What | Source |
-|---|---|---|
-| `data/openimages/annotations/` | box, image-label, rotation and class-name CSVs for train / validation / test | https://storage.googleapis.com/openimages/web/download_v7.html |
-| `data/personpath22/annotation/` | PersonPath22 annotations and `splits.json` | https://github.com/amazon-science/tracking-dataset |
-| `data/personpath22/test_videos.csv` | per-video size table, kept in [benchmarks/tier2](benchmarks/tier2) | this repo |
-| `third_party/D-FINE` | D-FINE code, commit `c09540b` | https://github.com/Peterande/D-FINE |
-| `models/dfine/` | `dfine_n_coco.pth`, `dfine_s_obj2coco.pth` | https://github.com/Peterande/storage/releases/tag/dfinev1.0 |
-
-The Tier 2 gender labels are in [benchmarks/tier2](benchmarks/tier2). The trained gender heads
-and ONNX files are not in git (too large); rebuild them with the commands below.
-
-```bash
-uv sync --all-groups   # plain `uv sync` leaves out the AGPL YOLOv8 and OpenVINO comparison models
-# Tier 1 data (Open Images val/test, ~720 MB)
-uv run python -m pure_eye.data.openimages --split validation
-uv run python -m pure_eye.data.openimages --split test
-# Tier 2 data (PersonPath22 subset, evaluation only, CC BY-NC 4.0)
-uv run python -m pure_eye.data.personpath all
-# classifier training data and heads
-uv run python -m pure_eye.data.oi_crops --images 30000
-uv run python scripts/build_teacher.py
-uv run python scripts/train_frozen_head.py --backbone tinyclip39m --aug-frac 0.5
-uv run python scripts/extend_oi_crops.py --images 30000
-# crops of the dev videos, only to report accuracy during fine-tuning (needs a stored video run)
-uv run python scripts/run_tier2.py --model 2s:pe=tinyclip39m_mlp --det-size dfine-s
-uv run python scripts/make_dev_crops.py runs/tier2_people_5fps/dfine-s+pe-tinyclip39m_mlp
-uv run python scripts/finetune_gender.py --name tinyclip39m_ft4 --blocks 4 --epochs 1.5
-# benchmarks
-uv run python scripts/run_tier1.py --model 2s:pe=tinyclip39m_ft4 --det-size dfine-s@800 --split val
-uv run python scripts/run_tier1.py --model 2s:pe=tinyclip39m_ft4 --det-size dfine-s@800 --split test
-uv run python scripts/run_tier2.py --model 2s:pe=tinyclip39m_ft4 --det-size dfine-s@800
-uv run python scripts/eval_tier1.py && uv run python scripts/eval_tier2.py
-uv run pytest -q
-```
-
-Third-party code is cloned into `third_party/` (D-FINE). MiVOLO v2 (reference only,
-CC BY-NC weights) runs in `envs/mivolo` because it needs older `transformers`/`timm`/`torch`.
 
 ## Auditing the video labels
 `uv run python scripts/make_review_page.py`, then `python3 web/serve.py 8766 runs/review_site`
