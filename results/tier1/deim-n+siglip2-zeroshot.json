@@ -1,0 +1,247 @@
+{
+ "model": "deim-n+siglip2-zeroshot",
+ "info": {
+  "name": "deim-n+siglip2-zeroshot",
+  "approach": "zero-shot body",
+  "license": "Apache-2.0",
+  "shippable": true,
+  "notes": "",
+  "params_m": 375,
+  "extra": {}
+ },
+ "val": {
+  "classes": {
+   "man": {
+    "n_gt": 1053,
+    "AP50": 0.0,
+    "thr": 0.5,
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "fp": 0,
+    "confusion": 0,
+    "dup": 0
+   },
+   "woman": {
+    "n_gt": 926,
+    "AP50": 0.0,
+    "thr": 0.5,
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "fp": 0,
+    "confusion": 0,
+    "dup": 0
+   }
+  },
+  "person": {
+   "n_gt": 1979,
+   "AP50": 0.0
+  },
+  "slices": {},
+  "thr_source": "best-F1 on this set",
+  "thr": {
+   "man": 0.5,
+   "woman": 0.5,
+   "person": 0.5
+  },
+  "confusion": {
+   "matrix": {
+    "man": {
+     "man": 0,
+     "woman": 0,
+     "person": 0,
+     "missed": 1053
+    },
+    "woman": {
+     "man": 0,
+     "woman": 0,
+     "person": 0,
+     "missed": 926
+    }
+   },
+   "man": {
+    "n": 1053,
+    "detected_rate": 0.0,
+    "correct_rate": 0.0,
+    "wrong_gender_rate_of_detected": NaN,
+    "unsure_rate_of_detected": NaN
+   },
+   "woman": {
+    "n": 926,
+    "detected_rate": 0.0,
+    "correct_rate": 0.0,
+    "wrong_gender_rate_of_detected": NaN,
+    "unsure_rate_of_detected": NaN
+   }
+  }
+ },
+ "test": {
+  "classes": {
+   "man": {
+    "n_gt": 3392,
+    "AP50": 0.0,
+    "thr": 0.5,
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "fp": 0,
+    "confusion": 0,
+    "dup": 0
+   },
+   "woman": {
+    "n_gt": 2971,
+    "AP50": 0.0,
+    "thr": 0.5,
+    "P": 0.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "fp": 0,
+    "confusion": 0,
+    "dup": 0
+   }
+  },
+  "person": {
+   "n_gt": 6363,
+   "AP50": 0.0
+  },
+  "slices": {
+   "small(<10%H)": {
+    "man": {
+     "n_gt": 145,
+     "AP50": 0.0,
+     "R": 0.0,
+     "P": 0.0,
+     "wrong_gender_rate": NaN
+    },
+    "woman": {
+     "n_gt": 224,
+     "AP50": 0.0,
+     "R": 0.0,
+     "P": 0.0,
+     "wrong_gender_rate": NaN
+    }
+   },
+   "medium(10-30%H)": {
+    "man": {
+     "n_gt": 711,
+     "AP50": 0.0,
+     "R": 0.0,
+     "P": 0.0,
+     "wrong_gender_rate": NaN
+    },
+    "woman": {
+     "n_gt": 562,
+     "AP50": 0.0,
+     "R": 0.0,
+     "P": 0.0,
+     "wrong_gender_rate": NaN
+    }
+   },
+   "large(>=30%H)": {
+    "man": {
+     "n_gt": 2536,
+     "AP50": 0.0,
+     "R": 0.0,
+     "P": 0.0,
+     "wrong_gender_rate": NaN
+    },
+    "woman": {
+     "n_gt": 2185,
+     "AP50": 0.0,
+     "R": 0.0,
+     "P": 0.0,
+     "wrong_gender_rate": NaN
+    }
+   },
+   "occluded": {
+    "man": {
+     "n_gt": 1813,
+     "R": 0.0,
+     "wrong_gender_rate": NaN
+    },
+    "woman": {
+     "n_gt": 1525,
+     "R": 0.0,
+     "wrong_gender_rate": NaN
+    }
+   },
+   "truncated": {
+    "man": {
+     "n_gt": 1470,
+     "R": 0.0,
+     "wrong_gender_rate": NaN
+    },
+    "woman": {
+     "n_gt": 1259,
+     "R": 0.0,
+     "wrong_gender_rate": NaN
+    }
+   },
+   "oi_boy_girl": {
+    "man": {
+     "n_gt": 1105,
+     "R": 0.0,
+     "wrong_gender_rate": NaN
+    },
+    "woman": {
+     "n_gt": 2040,
+     "R": 0.0,
+     "wrong_gender_rate": NaN
+    }
+   },
+   "depiction": {
+    "man": {
+     "n_gt": 29,
+     "R": 0.0,
+     "wrong_gender_rate": NaN
+    },
+    "woman": {
+     "n_gt": 62,
+     "R": 0.0,
+     "wrong_gender_rate": NaN
+    }
+   }
+  },
+  "thr_source": "given",
+  "thr": {
+   "man": 0.5,
+   "woman": 0.5,
+   "person": 0.5
+  },
+  "confusion": {
+   "matrix": {
+    "man": {
+     "man": 0,
+     "woman": 0,
+     "person": 0,
+     "missed": 3392
+    },
+    "woman": {
+     "man": 0,
+     "woman": 0,
+     "person": 0,
+     "missed": 2971
+    }
+   },
+   "man": {
+    "n": 3392,
+    "detected_rate": 0.0,
+    "correct_rate": 0.0,
+    "wrong_gender_rate_of_detected": NaN,
+    "unsure_rate_of_detected": NaN
+   },
+   "woman": {
+    "n": 2971,
+    "detected_rate": 0.0,
+    "correct_rate": 0.0,
+    "wrong_gender_rate_of_detected": NaN,
+    "unsure_rate_of_detected": NaN
+   }
+  }
+ },
+ "timing": {
+  "mean_ms": 0.012739260212189992,
+  "note": "Python/PyTorch on Apple M4, excludes cached stages"
+ }
+}

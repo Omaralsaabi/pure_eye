@@ -1,0 +1,234 @@
+{
+ "dfine-n+pe-tinyclip39m_mlp": {
+  "man": {
+   "ap50": 61.1,
+   "ci95": [
+    52.6,
+    68.5
+   ],
+   "ours_minus_this_ci95": [
+    8.0,
+    15.4
+   ]
+  },
+  "woman": {
+   "ap50": 59.3,
+   "ci95": [
+    54.7,
+    65.8
+   ],
+   "ours_minus_this_ci95": [
+    5.3,
+    8.7
+   ]
+  }
+ },
+ "dfine-n+pe-tinyclip8m_ft6": {
+  "man": {
+   "ap50": 59.8,
+   "ci95": [
+    51.8,
+    66.6
+   ],
+   "ours_minus_this_ci95": [
+    10.0,
+    16.1
+   ]
+  },
+  "woman": {
+   "ap50": 56.4,
+   "ci95": [
+    52.3,
+    62.3
+   ],
+   "ours_minus_this_ci95": [
+    8.4,
+    11.6
+   ]
+  }
+ },
+ "dfine-n+pe-tinyclip8m_mlp": {
+  "man": {
+   "ap50": 54.1,
+   "ci95": [
+    44.8,
+    62.6
+   ],
+   "ours_minus_this_ci95": [
+    13.2,
+    24.0
+   ]
+  },
+  "woman": {
+   "ap50": 52.9,
+   "ci95": [
+    48.0,
+    59.9
+   ],
+   "ours_minus_this_ci95": [
+    10.3,
+    16.3
+   ]
+  }
+ },
+ "dfine-s+pe-tinyclip39m_ft4": {
+  "man": {
+   "ap50": 70.8,
+   "ci95": [
+    64.8,
+    76.2
+   ],
+   "ours_minus_this_ci95": [
+    0.7,
+    2.9
+   ]
+  },
+  "woman": {
+   "ap50": 65.2,
+   "ci95": [
+    60.3,
+    71.4
+   ],
+   "ours_minus_this_ci95": [
+    -0.0,
+    2.2
+   ]
+  }
+ },
+ "dfine-s+pe-tinyclip39m_mlp": {
+  "man": {
+   "ap50": 68.9,
+   "ci95": [
+    61.7,
+    75.6
+   ],
+   "ours_minus_this_ci95": [
+    0.9,
+    6.5
+   ]
+  },
+  "woman": {
+   "ap50": 66.7,
+   "ci95": [
+    62.2,
+    72.7
+   ],
+   "ours_minus_this_ci95": [
+    -1.7,
+    0.7
+   ]
+  }
+ },
+ "dfine-s@800+pe-tinyclip39m_ft4": {
+  "man": {
+   "ap50": 72.7,
+   "ci95": [
+    66.7,
+    77.8
+   ]
+  },
+  "woman": {
+   "ap50": 66.3,
+   "ci95": [
+    61.7,
+    72.2
+   ]
+  }
+ },
+ "rfdetr-medium+fairface-res34": {
+  "man": {
+   "ap50": 42.3,
+   "ci95": [
+    33.5,
+    51.4
+   ],
+   "ours_minus_this_ci95": [
+    24.0,
+    36.0
+   ]
+  },
+  "woman": {
+   "ap50": 11.3,
+   "ci95": [
+    7.7,
+    15.5
+   ],
+   "ours_minus_this_ci95": [
+    49.4,
+    62.4
+   ]
+  }
+ },
+ "rfdetr-medium+siglip2-zeroshot": {
+  "man": {
+   "ap50": 66.5,
+   "ci95": [
+    59.8,
+    73.4
+   ],
+   "ours_minus_this_ci95": [
+    2.8,
+    8.3
+   ]
+  },
+  "woman": {
+   "ap50": 64.6,
+   "ci95": [
+    60.5,
+    70.8
+   ],
+   "ours_minus_this_ci95": [
+    -1.6,
+    5.0
+   ]
+  }
+ },
+ "yolov8s-oiv7": {
+  "man": {
+   "ap50": 44.1,
+   "ci95": [
+    30.9,
+    56.2
+   ],
+   "ours_minus_this_ci95": [
+    18.9,
+    40.1
+   ]
+  },
+  "woman": {
+   "ap50": 32.4,
+   "ci95": [
+    22.1,
+    41.0
+   ],
+   "ours_minus_this_ci95": [
+    24.8,
+    45.8
+   ]
+  }
+ },
+ "yolov8x-oiv7": {
+  "man": {
+   "ap50": 54.8,
+   "ci95": [
+    41.0,
+    67.0
+   ],
+   "ours_minus_this_ci95": [
+    7.5,
+    30.1
+   ]
+  },
+  "woman": {
+   "ap50": 48.9,
+   "ci95": [
+    39.4,
+    56.5
+   ],
+   "ours_minus_this_ci95": [
+    8.1,
+    27.9
+   ]
+  }
+ }
+}

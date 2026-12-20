@@ -1,0 +1,8 @@
+{
+ "teacher": "logreg(C=2.0) on google/siglip2-base-patch16-224 image features",
+ "val_auc": 0.9648525846356392,
+ "val_acc": 0.9021349274124679,
+ "val_acc_man": 0.9151619375179134,
+ "val_acc_woman": 0.8829247675401521,
+ "train_oof_auc": 0.9685880923462853
+}

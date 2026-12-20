@@ -1,0 +1,31 @@
+pure_eye
+Copyright 2026 pure_eye contributors. Licensed under the Apache License, Version 2.0.
+
+This project builds on the following third-party work. Their licenses apply to the
+respective components; see each project for full terms.
+
+Models and code used in the released pipeline
+- D-FINE (Peterande/D-FINE): Apache License 2.0. Person detector architecture and
+  pretrained weights (dfine_n_coco.pth; dfine_s_obj2coco.pth, Objects365 then COCO).
+- TinyCLIP (wkcn/TinyCLIP, Microsoft): MIT License. Vision backbones
+  TinyCLIP-ViT-39M-16-Text-19M-YFCC15M and TinyCLIP-ViT-8M-16-Text-3M-YFCC15M, last blocks fine-tuned.
+- ONNX Runtime / onnxruntime-web (Microsoft): MIT License.
+
+Data used to train the released weights
+- Open Images Dataset V7 (Google LLC): annotations licensed CC BY 4.0
+  (https://creativecommons.org/licenses/by/4.0/). Images are listed by Google as
+  CC BY 2.0; per-image authors and licenses are recorded in data/oi_crops/meta.csv.
+  Crops of ~28,000 Open Images training images were used to train the gender heads.
+- SigLIP 2 (Google, Apache License 2.0) image features were used as a distillation teacher
+  for experiments; the released 39M head is trained on the human labels only.
+
+Data used only for evaluation (not redistributed, not used for training)
+- PersonPath22 (Amazon Science): CC BY-NC 4.0. Our per-track gender labels for the
+  PersonPath22 test subset are an adaptation and are released under CC BY-NC 4.0.
+- Open Images V7 validation and test images (Tier 1 benchmark).
+
+Models used only as benchmark references (not part of the released pipeline)
+- MiVOLO v2 (WildChlamydia/MiVOLO): code Apache-2.0, weights CC BY-NC 4.0.
+- Ultralytics YOLOv8 Open Images V7 models: AGPL-3.0.
+- RF-DETR (Roboflow): Apache-2.0. FairFace (CC BY 4.0). OpenVINO Open Model Zoo (Apache-2.0).
+- Qwen3-VL-2B-Instruct (Apache-2.0) and MiVOLO v2 were used to pre-label evaluation tracks.

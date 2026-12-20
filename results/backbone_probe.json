@@ -1,0 +1,42 @@
+{
+ "mobilenetv4_conv_small (2.5M, IN-1k)": {
+  "params_m": 2.5,
+  "val_auc": 0.8343,
+  "val_acc": 0.7643,
+  "sec": 34
+ },
+ "vit_tiny_patch16 (5.5M, IN-21k)": {
+  "params_m": 5.5,
+  "val_auc": 0.8891,
+  "val_acc": 0.8114,
+  "sec": 48
+ },
+ "TinyCLIP ViT-8M/16 (YFCC15M)": {
+  "params_m": 8.1,
+  "val_auc": 0.9215,
+  "val_acc": 0.843,
+  "sec": 66
+ },
+ "DINOv2 ViT-S/14 (21M)": {
+  "params_m": 21.6,
+  "val_auc": 0.9097,
+  "val_acc": 0.8347,
+  "sec": 244
+ },
+ "reference: SigLIP 2 base teacher (93M, 6k crops)": {
+  "val_auc": 0.9624,
+  "val_acc": 0.8965
+ },
+ "TinyCLIP ViT-39M/16 (YFCC15M)": {
+  "params_m": 38.3,
+  "val_auc": 0.9632,
+  "val_acc": 0.8987,
+  "sec": 326
+ },
+ "TinyCLIP ViT-40M/32 (LAION-400M)": {
+  "params_m": 39.4,
+  "val_auc": 0.9487,
+  "val_acc": 0.8791,
+  "sec": 97
+ }
+}

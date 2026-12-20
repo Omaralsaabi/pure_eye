@@ -1,0 +1,74 @@
+{
+ "dfine-s_800": {
+  "file": "web/models/dfine-s_800.onnx",
+  "params_m": 10.28,
+  "fp32_mb": 42.1,
+  "gmacs": 19.15
+ },
+ "dfine-s_640": {
+  "file": "web/models/dfine-s_640.onnx",
+  "params_m": 10.25,
+  "fp32_mb": 41.8,
+  "gmacs": 12.75
+ },
+ "dfine-n_640": {
+  "file": "web/models/dfine-n_640.onnx",
+  "params_m": 3.75,
+  "fp32_mb": 15.5,
+  "gmacs": 3.66
+ },
+ "rfdetr-m_576": {
+  "file": "web/models/bench/rfdetr-m_576.onnx",
+  "params_m": 30.08,
+  "fp32_mb": 120.8,
+  "gmacs": 39.13
+ },
+ "yolov8x-oiv7_640": {
+  "file": "web/models/bench/yolov8x-oiv7_640_person.onnx",
+  "params_m": 68.7,
+  "fp32_mb": 275.1,
+  "gmacs": 130.3
+ },
+ "yolov8s-oiv7_640": {
+  "file": "web/models/bench/yolov8s-oiv7_640_person.onnx",
+  "params_m": 11.36,
+  "fp32_mb": 45.7,
+  "gmacs": 14.86
+ },
+ "yunet_640": {
+  "file": "web/models/bench/yunet_640.onnx",
+  "params_m": 0.05,
+  "fp32_mb": 0.2,
+  "gmacs": 0.34
+ },
+ "tinyclip39m": {
+  "file": "web/models/tinyclip39m_ft4.onnx",
+  "params_m": 38.59,
+  "fp32_mb": 154.6,
+  "gmacs": 7.99
+ },
+ "tinyclip8m": {
+  "file": "web/models/tinyclip8m_ft6.onnx",
+  "params_m": 8.28,
+  "fp32_mb": 33.3,
+  "gmacs": 1.79
+ },
+ "siglip2-b16": {
+  "file": "web/models/bench/siglip2-b16.onnx",
+  "params_m": 92.89,
+  "fp32_mb": 371.8,
+  "gmacs": 17.71
+ },
+ "fairface-res34": {
+  "file": "web/models/bench/fairface-res34.onnx",
+  "params_m": 21.29,
+  "fp32_mb": 85.2,
+  "gmacs": 3.66
+ },
+ "openvino-0238": {
+  "file": "web/models/bench/openvino-0238.onnx",
+  "params_m": 21.8,
+  "fp32_mb": 87.2,
+  "gmacs": 0.52
+ }
+}

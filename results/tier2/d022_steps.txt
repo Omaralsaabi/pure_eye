@@ -1,0 +1,16 @@
+# D-022 step by step on the Tier 2 test videos: the pipeline before (tracking.py at commit 6135b62) and after each change.
+# 'flips all' = old flip definition, 'shown' = new one. Intervals: 1,000 resamples of the 18 videos, [2.5%, median, 97.5%].
+old pipeline                     online AP 62.8/59.0 F1 67.0/65.5 offline AP 62.4/60.3 F1 66.5/66.7 | flips all 5.45 | person>=.4 5.96 | shown 2.76
+new smoothing                    online AP 66.6/65.0 F1 69.0/67.3 offline AP 68.9/66.7 F1 70.1/68.5 | flips all 10.4 | person>=.4 6.91 | shown 2.52
++retrained                       online AP 69.3/63.5 F1 70.3/67.3 offline AP 70.8/65.2 F1 71.2/68.0 | flips all 10.39 | person>=.4 6.16 | shown 2.51
++800px                           online AP 70.1/64.5 F1 71.2/68.3 offline AP 72.7/66.3 F1 72.6/69.3 | flips all 10.4 | person>=.4 6.17 | shown 2.31
+old pipeline -> +800px online {'man': [4.8, 7.2, 9.1], 'woman': [3.5, 5.6, 7.4]}
+old pipeline -> +800px offline {'man': [7.0, 10.2, 12.7], 'woman': [3.5, 5.8, 7.8]}
+old pipeline -> +retrained online {'man': [4.6, 6.4, 8.2], 'woman': [2.6, 4.7, 6.6]}
+old pipeline -> +retrained offline {'man': [5.6, 8.4, 10.6], 'woman': [2.0, 4.7, 7.1]}
+old pipeline -> new smoothing online {'man': [2.7, 3.8, 4.8], 'woman': [4.3, 6.2, 7.9]}
+old pipeline -> new smoothing offline {'man': [5.0, 6.4, 8.1], 'woman': [4.0, 6.3, 8.4]}
+new smoothing -> +retrained online {'man': [1.0, 2.5, 4.4], 'woman': [-2.3, -1.5, -0.8]}
+new smoothing -> +retrained offline {'man': [-0.9, 1.8, 4.7], 'woman': [-2.9, -1.5, -0.3]}
++retrained -> +800px online {'man': [-0.5, 0.8, 1.9], 'woman': [0.1, 0.9, 1.6]}
++retrained -> +800px offline {'man': [0.7, 1.8, 2.9], 'woman': [-0.0, 1.1, 2.2]}

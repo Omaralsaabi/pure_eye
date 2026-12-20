@@ -1,0 +1,254 @@
+{
+ "model": "dfine-s@800+pe-tinyclip39m_ft4",
+ "dev_videos": [
+  "uid_vid_00067",
+  "uid_vid_00018",
+  "uid_vid_00099",
+  "uid_vid_00158",
+  "uid_vid_00212",
+  "uid_vid_00100",
+  "uid_vid_00038",
+  "uid_vid_00078",
+  "uid_vid_00066",
+  "uid_vid_00057",
+  "uid_vid_00218",
+  "uid_vid_00167",
+  "uid_vid_00173",
+  "uid_vid_00221",
+  "uid_vid_00098",
+  "uid_vid_00080",
+  "uid_vid_00166",
+  "uid_vid_00161",
+  "uid_vid_00086"
+ ],
+ "trials": [
+  {
+   "changed": {},
+   "raw": {
+    "ap50_man": 71.4,
+    "ap50_woman": 66.8,
+    "mean_f1": 71.9
+   },
+   "online": {
+    "ap50_man": 73.4,
+    "ap50_woman": 68.8,
+    "mean_f1": 73.5
+   },
+   "offline": {
+    "ap50_man": 75.5,
+    "ap50_woman": 70.6,
+    "mean_f1": 74.6
+   }
+  },
+  {
+   "changed": {
+    "iou_high": 0.3
+   },
+   "online": {
+    "ap50_man": 73.2,
+    "ap50_woman": 68.4,
+    "mean_f1": 73.3
+   },
+   "offline": {
+    "ap50_man": 75.3,
+    "ap50_woman": 70.4,
+    "mean_f1": 74.5
+   }
+  },
+  {
+   "changed": {
+    "iou_high": 0.4
+   },
+   "online": {
+    "ap50_man": 73.2,
+    "ap50_woman": 68.5,
+    "mean_f1": 73.3
+   },
+   "offline": {
+    "ap50_man": 75.3,
+    "ap50_woman": 70.4,
+    "mean_f1": 74.4
+   }
+  },
+  {
+   "changed": {
+    "iou_high": 0.6
+   },
+   "online": {
+    "ap50_man": 73.4,
+    "ap50_woman": 68.9,
+    "mean_f1": 73.5
+   },
+   "offline": {
+    "ap50_man": 75.3,
+    "ap50_woman": 70.6,
+    "mean_f1": 74.6
+   }
+  },
+  {
+   "changed": {
+    "iou_low": 0.3
+   },
+   "online": {
+    "ap50_man": 73.5,
+    "ap50_woman": 69.0,
+    "mean_f1": 73.6
+   },
+   "offline": {
+    "ap50_man": 76.0,
+    "ap50_woman": 70.9,
+    "mean_f1": 74.7
+   }
+  },
+  {
+   "changed": {
+    "high": 0.3
+   },
+   "online": {
+    "ap50_man": 73.4,
+    "ap50_woman": 68.9,
+    "mean_f1": 73.5
+   },
+   "offline": {
+    "ap50_man": 75.8,
+    "ap50_woman": 70.7,
+    "mean_f1": 74.6
+   }
+  },
+  {
+   "changed": {
+    "buffer_s": 0.6
+   },
+   "online": {
+    "ap50_man": 73.7,
+    "ap50_woman": 68.9,
+    "mean_f1": 73.7
+   },
+   "offline": {
+    "ap50_man": 76.0,
+    "ap50_woman": 70.9,
+    "mean_f1": 75.0
+   }
+  },
+  {
+   "changed": {
+    "buffer_s": 1.5
+   },
+   "online": {
+    "ap50_man": 73.1,
+    "ap50_woman": 68.7,
+    "mean_f1": 73.3
+   },
+   "offline": {
+    "ap50_man": 75.4,
+    "ap50_woman": 70.4,
+    "mean_f1": 74.5
+   }
+  },
+  {
+   "changed": {
+    "buffer_s": 2.5
+   },
+   "online": {
+    "ap50_man": 72.4,
+    "ap50_woman": 68.3,
+    "mean_f1": 72.9
+   },
+   "offline": {
+    "ap50_man": 74.9,
+    "ap50_woman": 69.5,
+    "mean_f1": 73.8
+   }
+  },
+  {
+   "changed": {
+    "dup_iou": 0.8
+   },
+   "online": {
+    "ap50_man": 73.2,
+    "ap50_woman": 68.9,
+    "mean_f1": 73.5
+   },
+   "offline": {
+    "ap50_man": 75.6,
+    "ap50_woman": 71.0,
+    "mean_f1": 74.8
+   }
+  },
+  {
+   "changed": {
+    "dup_iou": 1.1
+   },
+   "online": {
+    "ap50_man": 73.5,
+    "ap50_woman": 69.5,
+    "mean_f1": 73.8
+   },
+   "offline": {
+    "ap50_man": 75.8,
+    "ap50_woman": 71.2,
+    "mean_f1": 74.9
+   }
+  },
+  {
+   "changed": {
+    "blend": 0.0
+   },
+   "online": {
+    "ap50_man": 73.4,
+    "ap50_woman": 68.8,
+    "mean_f1": 73.5
+   },
+   "offline": {
+    "ap50_man": 75.0,
+    "ap50_woman": 70.1,
+    "mean_f1": 74.2
+   }
+  },
+  {
+   "changed": {
+    "blend": 0.6
+   },
+   "online": {
+    "ap50_man": 73.4,
+    "ap50_woman": 68.8,
+    "mean_f1": 73.5
+   },
+   "offline": {
+    "ap50_man": 75.4,
+    "ap50_woman": 70.5,
+    "mean_f1": 74.4
+   }
+  },
+  {
+   "changed": {
+    "fill_s": 0.0
+   },
+   "online": {
+    "ap50_man": 73.4,
+    "ap50_woman": 68.8,
+    "mean_f1": 73.5
+   },
+   "offline": {
+    "ap50_man": 75.3,
+    "ap50_woman": 70.3,
+    "mean_f1": 74.6
+   }
+  },
+  {
+   "changed": {
+    "fill_s": 0.5
+   },
+   "online": {
+    "ap50_man": 73.4,
+    "ap50_woman": 68.8,
+    "mean_f1": 73.5
+   },
+   "offline": {
+    "ap50_man": 75.5,
+    "ap50_woman": 70.3,
+    "mean_f1": 74.6
+   }
+  }
+ ]
+}

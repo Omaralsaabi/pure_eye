@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pure_eye live blur</title>
+<style>
+  :root { color-scheme: dark; }
+  body { font: 15px/1.5 system-ui, sans-serif; margin: 0; padding: 1rem 1.25rem; background: #14161a; color: #e8eaed; }
+  .bar { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: center; margin-bottom: .75rem; }
+  button, select { font: inherit; color: inherit; background: #262a31; border: 1px solid #3d434d; border-radius: 6px; padding: .35rem .7rem; }
+  button { cursor: pointer; } button:hover { background: #303640; }
+  button[aria-pressed="true"] { background: #2b5fd9; border-color: #2b5fd9; }
+  :focus-visible { outline: 2px solid #8ab4f8; outline-offset: 2px; }
+  #screen { display: block; max-width: 100%; max-height: calc(100vh - 9rem); background: #000; border-radius: 8px; }
+  #status { min-height: 1.5em; margin: .6rem 0 0; font-variant-numeric: tabular-nums; color: #b8bdc7; }
+</style>
+</head>
+<body>
+<div class="bar" id="sources">
+  <button data-source="clip">Street clip</button>
+  <button data-source="webcam">Webcam</button>
+  <button data-source="tab">Share a tab or window</button>
+  <button data-source="file">Open a video file</button>
+  <input type="file" id="file" accept="video/*" hidden>
+</div>
+<div class="bar">
+  <label>Model <select id="model">
+    <option value="best">Best (800 px)</option>
+    <option value="fast">Faster (640 px)</option>
+    <option value="lite">Lite</option>
+  </select></label>
+  <label>Blur <select id="target"><option value="woman">women</option><option value="man">men</option><option value="">nobody</option></select></label>
+  <label><input type="checkbox" id="boxes"> Show what the model decided</label>
+</div>
+<canvas id="screen" width="1280" height="720"></canvas>
+<p id="status">Choose a source. Everything runs on this computer; no video is sent anywhere.</p>
+<script type="module">
+/* Live blurring. Three things run at their own pace:
+   capture  every video frame goes into a short buffer
+   model    takes the newest frame as soon as it has finished the previous one
+   screen   shows the buffer slightly late, so each frame has a model result before and after it;
+            boxes are interpolated between the two, which keeps the blur on people who move */
+import * as ort from "./node_modules/onnxruntime-web/dist/ort.webgpu.min.mjs";
+import { Tracker, dedupe } from "./tracking.mjs";
+
+// thresholds: results/tier2/<model>.json, tuned on the dev videos for live (online) use
+const MODELS = {
+  best: { det: "dfine-s_800", size: 800, clf: "tinyclip39m_ft4", thr: { woman: 0.369, man: 0.479 } },
+  fast: { det: "dfine-s_640", size: 640, clf: "tinyclip39m_ft4", thr: { woman: 0.372, man: 0.453 } },
+  lite: { det: "dfine-n_640", size: 640, clf: "tinyclip8m_ft6", thr: { woman: 0.334, man: 0.438 } },
+};
+const EVERY = 5;        // check each person's gender on every 5th model frame (D-023)
+const MAX_CHECKS = 8;   // per model frame, nearest (tallest) people first, so a crowd can't slow everything down
+const CROP = 224, MAX_W = 1280, MAX_BUFFER = 150;
+const MEAN = [0.485, 0.456, 0.406], STD = [0.229, 0.224, 0.225];
+const $ = (id) => document.getElementById(id);
+const query = new URLSearchParams(location.search);
+
+ort.env.wasm.numThreads = navigator.hardwareConcurrency || 4;
+ort.env.wasm.wasmPaths = new URL("./node_modules/onnxruntime-web/dist/", location.href).href;
+
+const video = Object.assign(document.createElement("video"), { muted: true, playsInline: true, loop: true });
+const screen = $("screen"), sctx = screen.getContext("2d");
+const cpu = (w, h) => new OffscreenCanvas(w, h).getContext("2d", { willReadFrequently: true });
+const full = cpu(2, 2), crop = cpu(CROP, CROP), tiny = new OffscreenCanvas(8, 64).getContext("2d"), mid = new OffscreenCanvas(32, 256).getContext("2d");
+let detIn = cpu(800, 800);
+
+let net = null, run = 0, W = 0, H = 0;  // run: goes up when the source or model changes, so old work is dropped
+let tracker, frames = [], pool = [], results = [], busy = false, shownT = 0, delay = 0.5;
+const stat = { ms: [], drawn: [], people: 0, checks: [] };
+window.pureEye = { stat, get delay() { return delay; }, get results() { return results; } };
+
+const say = (s) => ($("status").textContent = s);
+const loaded = {};
+async function load(name) {
+  const m = MODELS[name], opts = { executionProviders: ["webgpu"], graphOptimizationLevel: "all" };
+  const get = (f) => (loaded[f] ??= ort.InferenceSession.create(`models/${f}.onnx`, opts));
+  return { ...m, name, detector: await get(m.det), classifier: await get(m.clf) };
+}
+
+function reset() {  // an unfinished model run carries on, but its result is dropped
+  run++;
+  tracker = new Tracker();
+  pool.push(...frames.map((f) => f.c)); frames = []; results = [];
+  stat.ms.length = stat.drawn.length = stat.checks.length = 0;
+}
+
+function detectorInput(size) {
+  if (detIn.canvas.width !== size) detIn = cpu(size, size);
+  detIn.drawImage(full.canvas, 0, 0, size, size);
+  const d = detIn.getImageData(0, 0, size, size).data, n = size * size, f = new Float32Array(3 * n);
+  for (let i = 0, j = 0; i < n; i++, j += 4) { f[i] = d[j] / 255; f[n + i] = d[j + 1] / 255; f[2 * n + i] = d[j + 2] / 255; }
+  return new ort.Tensor("float32", f, [1, 3, size, size]);
+}
+
+function classifierInput(people) {
+  const n = CROP * CROP, f = new Float32Array(people.length * 3 * n);
+  people.forEach(({ b: [x1, y1, x2, y2] }, k) => {
+    const bw = x2 - x1, bh = y2 - y1, px = Math.max(0, x1 - 0.1 * bw), py = Math.max(0, y1 - 0.1 * bh);
+    const pw = Math.min(W, x2 + 0.1 * bw) - px, ph = Math.min(H, y2 + 0.1 * bh) - py;
+    const sc = CROP / Math.max(pw, ph), dw = pw * sc, dh = ph * sc;
+    crop.fillStyle = "rgb(114,114,114)"; crop.fillRect(0, 0, CROP, CROP);
+    crop.drawImage(full.canvas, px, py, pw, ph, (CROP - dw) / 2, (CROP - dh) / 2, dw, dh);
+    const d = crop.getImageData(0, 0, CROP, CROP).data, o = k * 3 * n;
+    for (let i = 0; i < n; i++) for (let c = 0; c < 3; c++) f[o + c * n + i] = (d[4 * i + c] / 255 - MEAN[c]) / STD[c];
+  });
+  return new ort.Tensor("float32", f, [people.length, 3, CROP, CROP]);
+}
+
+async function analyse(t) {
+  const mine = run, m = net;
+  const size = new ort.Tensor("int64", BigInt64Array.from([BigInt(W), BigInt(H)]), [1, 2]);
+  const r = await m.detector.run({ images: detectorInput(m.size), orig_target_sizes: size });
+  const [labels, boxes, scores] = await Promise.all([r.labels.getData(), r.boxes.getData(), r.scores.getData()]);
+  if (mine !== run) return;
+  let people = [];
+  for (let i = 0; i < scores.length; i++)
+    if (Number(labels[i]) === 0 && scores[i] >= 0.15) people.push({ b: Array.from(boxes.slice(4 * i, 4 * i + 4)), s: scores[i] });
+  people = dedupe(people);
+  tracker.assign(people, t);
+  // a label's score is at most the person score, so weaker people could not be shown anyway
+  const height = (p) => p.b[3] - p.b[1];
+  const due = tracker.due(people.filter((p) => p.s >= Math.min(m.thr.woman, m.thr.man)), EVERY)
+    .sort((p, q) => height(q) - height(p)).slice(0, MAX_CHECKS);
+  if (due.length) {
+    const o = await m.classifier.run({ crops: classifierInput(due) });
+    const pw = await o.p_woman.getData();
+    if (mine !== run) return;
+    due.forEach((p, i) => tracker.addEvidence(p, pw[i]));
+  }
+  for (const p of people) p.track = tracker.tracks.get(p.id);
+  results.push({ t, people: new Map(people.map((p) => [p.id, p])) });
+  stat.people = people.filter((p) => p.s >= m.thr.woman).length;
+  stat.checks.push(due.length); if (stat.checks.length > 30) stat.checks.shift();
+}
+
+async function kick(t) {
+  if (busy || !net) return;
+  busy = true;
+  const mine = run, t0 = performance.now();
+  if (full.canvas.width !== W || full.canvas.height !== H) { full.canvas.width = W; full.canvas.height = H; }
+  full.drawImage(video, 0, 0, W, H);
+  try { await analyse(t); } catch (e) { say(`The model failed: ${e.message}`); throw e; } finally { busy = false; }
+  if (mine !== run) return;
+  stat.ms.push(performance.now() - t0); if (stat.ms.length > 30) stat.ms.shift();
+}
+
+function capture(now) {
+  video.requestVideoFrameCallback(capture);
+  if (!net || !video.videoWidth) return;
+  if (video.videoWidth !== W || video.videoHeight !== H) {
+    W = video.videoWidth; H = video.videoHeight;
+    const k = Math.min(1, MAX_W / W);
+    screen.width = Math.round(W * k); screen.height = Math.round(H * k);
+    frames = []; pool = []; reset();
+  }
+  const t = now / 1000;
+  const c = pool.pop() ?? (frames.length >= MAX_BUFFER ? frames.shift().c : new OffscreenCanvas(screen.width, screen.height));
+  c.getContext("2d").drawImage(video, 0, 0, c.width, c.height);
+  frames.push({ t, c });
+  kick(t);
+}
+
+/** Where everyone is at time t, from the model results just before and after it. */
+function peopleAt(t) {
+  let i = results.findIndex((r) => r.t >= t);
+  if (i < 0) i = results.length - 1;
+  const b = results[i], a = results[i - 1] ?? b, z = b.t > a.t ? Math.min(1, Math.max(0, (t - a.t) / (b.t - a.t))) : 1;
+  const out = [];
+  for (const id of new Set([...a.people.keys(), ...b.people.keys()])) {
+    const p = a.people.get(id) ?? b.people.get(id), q = b.people.get(id) ?? p;
+    const pw = p.track.pw;  // the newest evidence, which may come from after time t
+    if (pw === undefined) continue;
+    const s = (1 - z) * p.s + z * q.s, label = pw >= 0.5 ? "woman" : "man", score = s * Math.max(pw, 1 - pw);
+    if (score >= net.thr[label]) out.push({ id, label, score, b: p.b.map((v, k) => (1 - z) * v + z * q.b[k]) });
+  }
+  return out;
+}
+
+/** Blur one box on the screen. Call with the smallest box first: each reads what is already drawn. */
+function blurBox([x1, y1, x2, y2]) {
+  const p = 0.1 * (x2 - x1), w = x2 - x1 + 2 * p, h = y2 - y1 + 2 * p;
+  const a = Math.max(0, x1 - p), b = Math.max(0, y1 - p), cw = Math.min(screen.width, x2 + p) - a, ch = Math.min(screen.height, y2 + p) - b;
+  if (cw < 2 || ch < 2) return;
+  const cell = w / 7, cols = Math.min(8, Math.max(2, Math.round(cw / cell))), rows = Math.min(64, Math.max(2, Math.round(ch / cell)));
+  tiny.imageSmoothingQuality = mid.imageSmoothingQuality = sctx.imageSmoothingQuality = "high";
+  tiny.drawImage(screen, a, b, cw, ch, 0, 0, cols, rows);
+  mid.drawImage(tiny.canvas, 0, 0, cols, rows, 0, 0, 4 * cols, 4 * rows);  // enlarging in two steps hides the grid
+  sctx.save();
+  sctx.beginPath(); sctx.roundRect(x1 - p, y1 - p, w, h, 0.18 * w); sctx.clip();  // may reach past the picture's border
+  sctx.drawImage(mid.canvas, 0, 0, 4 * cols, 4 * rows, a, b, cw, ch);
+  sctx.restore();
+}
+
+function draw(now) {
+  requestAnimationFrame(draw);
+  if (!results.length || !frames.length) return;
+  // a frame waits for the model to finish the one before it, and then itself
+  const want = stat.ms.length ? Math.min(3, (2.2 * Math.max(...stat.ms.slice(-8))) / 1000) : delay;
+  delay += (want - delay) * 0.03;
+  shownT = Math.max(frames[0].t, Math.min(now / 1000 - delay, results.at(-1).t));
+  while (frames.length > 1 && frames[1].t <= shownT) pool.push(frames.shift().c);
+  while (results.length > 2 && results[1].t < frames[0].t) results.shift();
+  const f = frames[0];
+  if (f.drawn) return;
+  f.drawn = true;
+  const people = peopleAt(f.t), k = f.c.width / W, scale = (b) => b.map((v) => v * k);
+  sctx.drawImage(f.c, 0, 0);
+  const width = (p) => p.b[2] - p.b[0];
+  for (const p of people.filter((p) => p.label === $("target").value).sort((p, q) => width(p) - width(q))) blurBox(scale(p.b));
+  if ($("boxes").checked) for (const p of people) {
+    const [x1, y1, x2, y2] = scale(p.b);
+    sctx.strokeStyle = sctx.fillStyle = p.label === "woman" ? "#e63cb4" : "#2896e6";
+    sctx.lineWidth = 2; sctx.strokeRect(x1, y1, x2 - x1, y2 - y1);
+    sctx.font = "13px system-ui"; sctx.fillText(`${p.label} ${Math.round(100 * p.score)}%`, x1, Math.max(12, y1 - 4));
+  }
+  stat.drawn.push(now); while (stat.drawn[0] < now - 2000) stat.drawn.shift();
+}
+
+setInterval(() => {
+  if (!stat.ms.length || !stat.drawn.length) return;
+  const ms = stat.ms.reduce((a, b) => a + b) / stat.ms.length;
+  say(`Picture ${(stat.drawn.length / 2).toFixed(0)} frames/s · model ${(1000 / ms).toFixed(1)} frames/s · ` +
+      `${stat.people} people found · shown ${delay.toFixed(1)} s late`);
+}, 500);
+
+async function start(source, file) {
+  const before = video.srcObject;
+  let stream = null, url = null;
+  try {
+    if (source === "webcam") stream = await navigator.mediaDevices.getUserMedia({ video: { width: { ideal: 1280 }, height: { ideal: 720 } } });
+    else if (source === "tab") stream = await navigator.mediaDevices.getDisplayMedia({ video: { frameRate: 30 } });
+    else if (source === "file") url = URL.createObjectURL(file);
+    else {
+      const r = await fetch("samples/street.webm");
+      if (!r.ok) throw new Error("web/samples/street.webm is missing");
+      url = URL.createObjectURL(await r.blob());  // from memory, so it can loop
+    }
+  } catch (e) { say(`Could not open that source: ${e.message}`); return; }
+  before?.getTracks().forEach((t) => t.stop());
+  document.querySelectorAll("[data-source]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.source === source));
+  if (!net) { say("Loading the model…"); net = await load($("model").value); }
+  reset();
+  video.srcObject = stream;
+  if (url) video.src = url;
+  await video.play();
+}
+
+$("sources").addEventListener("click", (e) => {
+  const s = e.target.dataset?.source;
+  if (s === "file") $("file").click(); else if (s) start(s);
+});
+$("file").addEventListener("change", (e) => e.target.files[0] && start("file", e.target.files[0]));
+$("model").addEventListener("change", async () => {
+  if (!net) return;
+  say("Loading the model…"); net = null; reset();
+  net = await load($("model").value);
+});
+video.addEventListener("seeked", reset);  // the clip started again
+video.requestVideoFrameCallback(capture);
+requestAnimationFrame(draw);
+if (!navigator.gpu) say("This browser has no WebGPU. Use a current version of Chrome or Edge.");
+if (MODELS[query.get("model")]) $("model").value = query.get("model");
+if (query.get("source") === "clip") start("clip");
+</script>
+</body>
+</html>

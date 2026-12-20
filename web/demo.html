@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>pure_eye · browser reference pipeline</title>
+<style>
+  body { font: 14px/1.5 system-ui, sans-serif; margin: 1.5rem; }
+  #wrap { position: relative; display: inline-block; }
+  canvas { position: absolute; left: 0; top: 0; }
+  pre { background: #f4f4f4; padding: .75rem; }
+</style>
+</head>
+<body>
+<h1>pure_eye browser reference pipeline</h1>
+<p>Video → person detector (ONNX) → greedy IoU tracker → gender classifier on new or stale tracks
+→ per-track smoothing. Blue box = man, red = woman, grey = not yet known. This is a reference
+for measuring speed in a real browser, not the product.
+Parameters: <code>video=</code>, <code>det=</code>, <code>clf=</code>, <code>ep=webgpu|wasm</code>,
+<code>size=640</code>, <code>refresh=5</code> (classify a track every N processed frames), <code>frames=300</code>.</p>
+<div id="wrap"><video id="v" muted playsinline crossorigin="anonymous"></video><canvas id="c"></canvas></div>
+<pre id="result">loading…</pre>
+<script type="module">
+import * as ort from "./node_modules/onnxruntime-web/dist/ort.webgpu.min.mjs";
+const q = new URLSearchParams(location.search);
+const P = {
+  video: q.get("video") || "samples/sample.mp4",
+  det: q.get("det") || "models/dfine-n_640.onnx",
+  clf: q.get("clf") || "models/classifier.onnx",
+  ep: q.get("ep") || "webgpu",
+  size: +(q.get("size") || 640),
+  clfSize: +(q.get("clfsize") || 224),
+  refresh: +(q.get("refresh") || 5),
+  frames: +(q.get("frames") || 300),
+  detThr: +(q.get("thr") || 0.4),
+};
+ort.env.wasm.numThreads = navigator.hardwareConcurrency || 4;
+ort.env.wasm.wasmPaths = new URL("./node_modules/onnxruntime-web/dist/", location.href).href;
+const out = document.getElementById("result");
+const opts = { executionProviders: [P.ep], graphOptimizationLevel: "all" };
+const det = await ort.InferenceSession.create(P.det, opts);
+const clf = await ort.InferenceSession.create(P.clf, opts);
+
+const video = document.getElementById("v");
+video.src = P.video;
+await new Promise((r) => (video.onloadeddata = r));
+const W = video.videoWidth, H = video.videoHeight;
+const canvas = document.getElementById("c");
+canvas.width = W; canvas.height = H;
+const ctx = canvas.getContext("2d");
+const work = new OffscreenCanvas(P.size, P.size);
+const wctx = work.getContext("2d", { willReadFrequently: true });
+const crop = new OffscreenCanvas(P.clfSize, P.clfSize);
+const cctx = crop.getContext("2d", { willReadFrequently: true });
+const MEAN = [0.485, 0.456, 0.406], STD = [0.229, 0.224, 0.225];
+
+function detInput() {
+  wctx.drawImage(video, 0, 0, P.size, P.size);
+  const d = wctx.getImageData(0, 0, P.size, P.size).data;
+  const n = P.size * P.size, f = new Float32Array(3 * n);
+  for (let i = 0; i < n; i++) { f[i] = d[4 * i] / 255; f[n + i] = d[4 * i + 1] / 255; f[2 * n + i] = d[4 * i + 2] / 255; }
+  return new ort.Tensor("float32", f, [1, 3, P.size, P.size]);
+}
+function clfInput(boxes) {
+  const s = P.clfSize, n = s * s, f = new Float32Array(boxes.length * 3 * n);
+  boxes.forEach((b, k) => {
+    const [x1, y1, x2, y2] = b, bw = x2 - x1, bh = y2 - y1;
+    const px1 = Math.max(0, x1 - 0.1 * bw), py1 = Math.max(0, y1 - 0.1 * bh);
+    const pw = Math.min(W, x2 + 0.1 * bw) - px1, ph = Math.min(H, y2 + 0.1 * bh) - py1;
+    const sc = s / Math.max(pw, ph), dw = pw * sc, dh = ph * sc;
+    cctx.fillStyle = "rgb(114,114,114)"; cctx.fillRect(0, 0, s, s);
+    cctx.drawImage(video, px1, py1, pw, ph, (s - dw) / 2, (s - dh) / 2, dw, dh);
+    const d = cctx.getImageData(0, 0, s, s).data, o = k * 3 * n;
+    for (let i = 0; i < n; i++) for (let c = 0; c < 3; c++) f[o + c * n + i] = (d[4 * i + c] / 255 - MEAN[c]) / STD[c];
+  });
+  return new ort.Tensor("float32", f, [boxes.length, 3, s, s]);
+}
+const iou = (a, b) => {
+  const iw = Math.max(0, Math.min(a[2], b[2]) - Math.max(a[0], b[0])), ih = Math.max(0, Math.min(a[3], b[3]) - Math.max(a[1], b[1]));
+  const i = iw * ih; return i / ((a[2] - a[0]) * (a[3] - a[1]) + (b[2] - b[0]) * (b[3] - b[1]) - i + 1e-9);
+};
+// share of a hidden by b, if b stands in front (lower feet); see pure_eye/video/matching.py
+const hidden = (a, b) => {
+  if (b[3] <= a[3]) return 0;
+  const iw = Math.max(0, Math.min(a[2], b[2]) - Math.max(a[0], b[0])), ih = Math.max(0, Math.min(a[3], b[3]) - Math.max(a[1], b[1]));
+  return (iw * ih) / ((a[2] - a[0]) * (a[3] - a[1]) + 1e-9);
+};
+// how much this frame's gender evidence counts: clearly seen, not hidden, large
+const weight = (p, all) => {
+  const cover = Math.max(0, ...all.map((o) => (o === p ? 0 : hidden(p.b, o.b))));
+  return p.s * Math.max(0.05, 1 - cover) * Math.sqrt(Math.min(3, Math.max(0.1, (p.b[3] - p.b[1]) / 100)));
+};
+let tracks = [], nextId = 0, step = 0;
+const t = { det: [], clf: [], total: [] };
+let nClf = 0;
+
+async function processFrame() {
+  const t0 = performance.now();
+  const r = await det.run({ images: detInput(), orig_target_sizes: new ort.Tensor("int64", BigInt64Array.from([BigInt(W), BigInt(H)]), [1, 2]) });
+  const labels = await r.labels.getData(), boxes = await r.boxes.getData(), scores = await r.scores.getData();
+  const t1 = performance.now();
+  const people = [];
+  for (let i = 0; i < scores.length; i++) if (Number(labels[i]) === 0 && scores[i] >= P.detThr) people.push({ b: Array.from(boxes.slice(4 * i, 4 * i + 4)), s: scores[i] });
+  // greedy IoU association, best pairs first
+  step++;
+  people.forEach((p) => (p.w = weight(p, people)));
+  const pairs = [], used = new Set(), seen = new Set();
+  tracks.forEach((tr, i) => people.forEach((p, j) => { const v = iou(tr.b, p.b); if (v >= 0.5) pairs.push([v, i, j]); }));
+  for (const [, i, j] of pairs.sort((x, y) => y[0] - x[0])) if (!seen.has(i) && !used.has(j)) {
+    seen.add(i); used.add(j); Object.assign(tracks[i], { b: people[j].b, s: people[j].s, q: people[j].w, miss: 0 });
+  }
+  tracks.forEach((tr, i) => { if (!seen.has(i)) tr.miss++; });
+  people.forEach((p, j) => { if (!used.has(j)) tracks.push({ id: nextId++, b: p.b, s: p.s, q: p.w, miss: 0, ev: 0, w: 0, last: -1e9 }); });
+  tracks = tracks.filter((tr) => tr.miss <= 10); // 1 s at 10 processed frames per second
+  const due = tracks.filter((tr) => tr.miss === 0 && step - tr.last >= P.refresh);
+  if (due.length) {
+    const o = await clf.run({ crops: clfInput(due.map((d) => d.b)) });
+    const pw = await o.p_woman.getData();
+    due.forEach((tr, k) => { const p = Math.min(0.98, Math.max(0.02, pw[k])); tr.ev += tr.q * Math.log(p / (1 - p)); tr.w += tr.q; tr.last = step; });
+    nClf += due.length;
+  }
+  const t2 = performance.now();
+  t.det.push(t1 - t0); t.clf.push(t2 - t1); t.total.push(t2 - t0);
+  ctx.clearRect(0, 0, W, H); ctx.lineWidth = Math.max(2, W / 400);
+  for (const tr of tracks) if (tr.miss === 0) {
+    ctx.strokeStyle = tr.w === 0 ? "#999" : tr.ev / tr.w > 0 ? "#e0245e" : "#1d72f3";
+    ctx.strokeRect(tr.b[0], tr.b[1], tr.b[2] - tr.b[0], tr.b[3] - tr.b[1]);
+  }
+}
+const med = (a) => { const s = [...a].sort((x, y) => x - y); return +s[Math.floor(s.length / 2)].toFixed(1); };
+const mean = (a) => +(a.reduce((x, y) => x + y, 0) / a.length).toFixed(1);
+const p90 = (a) => { const s = [...a].sort((x, y) => x - y); return +s[Math.floor(s.length * 0.9)].toFixed(1); };
+// step through the video frame by frame (deterministic, independent of display rate)
+const dt = 1 / 10; // 10 FPS processing, as in the Tier 2 benchmark
+for (let i = 0; i < P.frames && video.currentTime + dt < video.duration; i++) {
+  video.currentTime = Math.min(video.duration, i * dt);
+  await new Promise((r) => (video.onseeked = r));
+  await processFrame();
+}
+out.textContent = JSON.stringify({
+  ep: P.ep, frames: t.total.length, det_size: P.size, refresh: P.refresh,
+  median_ms: { detector: med(t.det), classifier_and_tracking: med(t.clf), total: med(t.total) },
+  mean_ms: { detector: mean(t.det), classifier_and_tracking: mean(t.clf), total: mean(t.total) },
+  p90_total_ms: p90(t.total),
+  fps_equivalent_mean: +(1000 / mean(t.total)).toFixed(1),
+  classifier_calls: nClf, classifier_calls_per_frame: +(nClf / t.total.length).toFixed(2), tracks_created: nextId, userAgent: navigator.userAgent,
+}, null, 2);
+</script>
+</body>
+</html>

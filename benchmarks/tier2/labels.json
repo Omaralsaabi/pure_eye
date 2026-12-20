@@ -1,0 +1,9596 @@
+{
+"uid_vid_00008": {
+"0": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 362
+},
+"1": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 348
+},
+"2": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 321
+},
+"3": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 367
+},
+"4": {
+"label": "man",
+"how": "claude-review",
+"hmax": 347
+},
+"5": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 351
+},
+"6": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 382
+},
+"7": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 326
+},
+"8": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 337
+},
+"10": {
+"label": "man",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 339
+},
+"11": {
+"label": "man",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 373
+},
+"12": {
+"label": "man",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 385
+},
+"13": {
+"label": "unsure",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 312
+},
+"14": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 341
+},
+"15": {
+"label": "man",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 308
+},
+"16": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 350
+},
+"17": {
+"label": "man",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 391
+},
+"18": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 365
+},
+"19": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 338
+},
+"20": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 310
+},
+"21": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 288
+},
+"22": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 349
+},
+"23": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 352
+},
+"24": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 96
+},
+"25": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 324
+},
+"26": {
+"label": "man",
+"how": "claude-review",
+"hmax": 351
+},
+"27": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 322
+},
+"28": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 344
+},
+"29": {
+"label": "man",
+"how": "claude-review",
+"hmax": 352
+},
+"30": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 374
+},
+"31": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 372
+},
+"32": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 334
+},
+"33": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 352
+},
+"34": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 378
+},
+"35": {
+"label": "man",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 336
+},
+"36": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 316
+},
+"37": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 397
+},
+"38": {
+"label": "unsure",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 353
+},
+"39": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 376
+},
+"40": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 338
+},
+"41": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 328
+},
+"42": {
+"label": "man",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 380
+},
+"43": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 345
+},
+"44": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 356
+}
+},
+"uid_vid_00009": {
+"0": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 69
+},
+"1": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 58
+},
+"2": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 63
+},
+"3": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 26
+},
+"4": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 29
+},
+"5": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 299
+},
+"7": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 24
+},
+"8": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 23
+},
+"9": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 23
+},
+"10": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 25
+},
+"11": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 70
+},
+"12": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 142
+},
+"15": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 285
+},
+"16": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 21
+},
+"17": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 66
+},
+"18": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 518
+},
+"19": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 38
+},
+"20": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 542
+},
+"21": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 440
+},
+"22": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 25
+},
+"23": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 478
+},
+"24": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 72
+},
+"25": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 31
+},
+"26": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 67
+},
+"27": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 48
+},
+"28": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 117
+},
+"30": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 63
+},
+"32": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 112
+},
+"33": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 134
+}
+},
+"uid_vid_00018": {
+"0": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 170
+},
+"1": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 79
+},
+"2": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 77
+},
+"4": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 130
+},
+"5": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 126
+},
+"6": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 151
+},
+"7": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 121
+},
+"8": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 95
+},
+"9": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 101
+},
+"10": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 127
+},
+"11": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 117
+},
+"12": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 82
+},
+"13": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 102
+},
+"14": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 63
+},
+"15": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 52
+},
+"16": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 54
+},
+"17": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 86
+}
+},
+"uid_vid_00038": {
+"0": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 428
+},
+"1": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 392
+},
+"2": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 425
+},
+"3": {
+"label": "unsure",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 147
+},
+"4": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 841
+},
+"5": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 1080
+},
+"6": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 571
+},
+"7": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 76
+},
+"8": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 1080
+},
+"11": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 1080
+},
+"12": {
+"label": "man",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 774
+},
+"13": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 81
+},
+"14": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 948
+},
+"15": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 1080
+},
+"16": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 335
+},
+"17": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 508
+},
+"18": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 375
+},
+"19": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 177
+},
+"20": {
+"label": "man",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 1080
+},
+"21": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 477
+},
+"22": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 598
+},
+"23": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 53
+},
+"26": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 1080
+},
+"27": {
+"label": "man",
+"how": "claude-review",
+"hmax": 386
+},
+"28": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 550
+},
+"29": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 1080
+},
+"32": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 855
+},
+"33": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 523
+},
+"34": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 626
+},
+"35": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 370
+},
+"36": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 1080
+},
+"38": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 1080
+},
+"39": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 89
+}
+},
+"uid_vid_00051": {
+"0": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 21
+},
+"1": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 353
+},
+"2": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 66
+},
+"3": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 161
+},
+"4": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 39
+},
+"5": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 177
+},
+"6": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 109
+},
+"7": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 206
+},
+"8": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 178
+},
+"9": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 176
+},
+"10": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 172
+},
+"11": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 96
+},
+"12": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 73
+},
+"13": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 253
+},
+"14": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 166
+},
+"15": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 154
+},
+"16": {
+"label": "man",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 548
+},
+"17": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 247
+},
+"18": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 161
+},
+"19": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 721
+},
+"20": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 145
+},
+"21": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 242
+},
+"22": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 104
+},
+"23": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 65
+},
+"25": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 108
+},
+"26": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 228
+},
+"27": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 220
+},
+"28": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 97
+},
+"29": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 266
+},
+"30": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 426
+},
+"31": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 118
+},
+"32": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 380
+},
+"33": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 285
+},
+"34": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 721
+},
+"35": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 272
+},
+"36": {
+"label": "man",
+"how": "claude-review",
+"hmax": 265
+},
+"37": {
+"label": "unsure",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 153
+},
+"38": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 65
+},
+"39": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 134
+},
+"40": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 132
+},
+"41": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 138
+},
+"42": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 144
+},
+"43": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 118
+},
+"44": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 60
+},
+"45": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 109
+},
+"46": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 129
+},
+"47": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 180
+},
+"48": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 156
+},
+"49": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 190
+},
+"50": {
+"label": "man",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 375
+},
+"51": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 135
+},
+"52": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 78
+},
+"53": {
+"label": "man",
+"how": "claude-review",
+"hmax": 102
+},
+"54": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 108
+},
+"55": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 352
+},
+"56": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 160
+},
+"57": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 317
+},
+"58": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 138
+},
+"59": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 728
+},
+"60": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 429
+},
+"61": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 249
+},
+"62": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 321
+},
+"63": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 250
+},
+"64": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 509
+},
+"65": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 351
+},
+"66": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 208
+},
+"67": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 551
+},
+"68": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 154
+},
+"69": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 99
+},
+"70": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 162
+},
+"71": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 405
+},
+"72": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 252
+},
+"73": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 147
+},
+"74": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 401
+},
+"75": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 95
+},
+"76": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 129
+},
+"77": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 293
+},
+"78": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 112
+},
+"79": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 19
+}
+},
+"uid_vid_00057": {
+"0": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 260
+},
+"1": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 173
+},
+"2": {
+"label": "man",
+"how": "claude-review",
+"hmax": 121
+},
+"3": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 227
+},
+"4": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 151
+},
+"5": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 241
+},
+"6": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 158
+},
+"7": {
+"label": "unsure",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 315
+},
+"8": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 222
+},
+"9": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 211
+},
+"10": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 233
+},
+"11": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 403
+},
+"12": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 361
+},
+"13": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 396
+},
+"14": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 380
+},
+"15": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 336
+},
+"16": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 101
+},
+"17": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 211
+},
+"18": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 126
+},
+"19": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 379
+},
+"20": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 149
+},
+"21": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 207
+},
+"22": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 374
+},
+"23": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 150
+},
+"24": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 267
+},
+"25": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 359
+},
+"26": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 219
+},
+"27": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 149
+},
+"28": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 273
+},
+"29": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 229
+},
+"30": {
+"label": "unsure",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 158
+},
+"31": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 248
+},
+"32": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 375
+},
+"33": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 408
+},
+"34": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 375
+},
+"35": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 84
+},
+"36": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 107
+},
+"37": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 397
+},
+"38": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 217
+},
+"39": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 172
+},
+"40": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 390
+},
+"41": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 205
+},
+"42": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 87
+}
+},
+"uid_vid_00063": {
+"0": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 356
+},
+"1": {
+"label": "unsure",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 409
+},
+"2": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 388
+},
+"3": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 657
+},
+"4": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 644
+},
+"5": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 400
+},
+"6": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 55
+},
+"7": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 452
+},
+"8": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 665
+},
+"9": {
+"label": "man",
+"how": "claude-review",
+"hmax": 650
+},
+"10": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 640
+},
+"11": {
+"label": "man",
+"how": "claude-review",
+"hmax": 705
+},
+"12": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 560
+},
+"13": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 413
+},
+"14": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 491
+},
+"15": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 456
+},
+"16": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 801
+},
+"17": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 70
+},
+"18": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 528
+},
+"19": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 76
+}
+},
+"uid_vid_00066": {
+"0": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 70
+},
+"1": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 106
+},
+"2": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 86
+},
+"3": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 42
+},
+"4": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 49
+},
+"5": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 153
+},
+"6": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 70
+},
+"7": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 333
+},
+"8": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 56
+},
+"9": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 49
+},
+"10": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 107
+},
+"11": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 46
+},
+"12": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 47
+},
+"13": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 105
+},
+"14": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 89
+},
+"15": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 52
+},
+"16": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 44
+},
+"17": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 46
+},
+"18": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 152
+},
+"19": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 43
+},
+"20": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 356
+},
+"21": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 43
+},
+"22": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 50
+},
+"23": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 64
+},
+"25": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 122
+},
+"26": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 43
+},
+"27": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 56
+},
+"28": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 105
+},
+"29": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 91
+},
+"30": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 53
+},
+"31": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 96
+},
+"32": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 943
+},
+"33": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 58
+},
+"34": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 119
+},
+"35": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 47
+},
+"36": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 48
+},
+"37": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 43
+},
+"38": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 148
+},
+"39": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 58
+},
+"40": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 113
+}
+},
+"uid_vid_00067": {
+"0": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 774
+},
+"1": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 828
+},
+"2": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 868
+},
+"3": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 780
+}
+},
+"uid_vid_00071": {
+"1": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 287
+},
+"2": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 260
+},
+"3": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 242
+},
+"4": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 463
+},
+"5": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 272
+},
+"6": {
+"label": "unsure",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 275
+},
+"7": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 248
+},
+"8": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 50
+},
+"9": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 68
+},
+"10": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 72
+}
+},
+"uid_vid_00076": {
+"0": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 219
+},
+"1": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 415
+},
+"3": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 289
+},
+"4": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 111
+},
+"5": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 291
+},
+"6": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 380
+},
+"7": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 434
+},
+"8": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 391
+},
+"9": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 737
+},
+"10": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 349
+},
+"11": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 729
+},
+"12": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 671
+},
+"13": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 693
+},
+"14": {
+"label": "man",
+"how": "claude-review",
+"hmax": 667
+},
+"15": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 585
+},
+"17": {
+"label": "man",
+"how": "claude-review",
+"hmax": 445
+},
+"18": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 627
+},
+"19": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 281
+},
+"20": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 649
+},
+"21": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 640
+},
+"23": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 399
+},
+"24": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 599
+},
+"25": {
+"label": "unsure",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 118
+},
+"26": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 287
+}
+},
+"uid_vid_00078": {
+"0": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 236
+},
+"1": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 229
+},
+"2": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 262
+},
+"3": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 230
+},
+"5": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 241
+},
+"6": {
+"label": "man",
+"how": "claude-review",
+"hmax": 256
+},
+"7": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 248
+},
+"8": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 209
+},
+"9": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 273
+},
+"10": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 246
+},
+"11": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 249
+},
+"12": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 270
+},
+"13": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 240
+},
+"15": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 266
+},
+"16": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 233
+},
+"17": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 276
+},
+"18": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 217
+},
+"19": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 265
+},
+"20": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 228
+},
+"21": {
+"label": "man",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 269
+},
+"22": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 232
+},
+"23": {
+"label": "man",
+"how": "claude-review",
+"hmax": 270
+},
+"24": {
+"label": "man",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 247
+},
+"25": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 259
+},
+"26": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 232
+},
+"27": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 207
+},
+"28": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 255
+},
+"30": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 230
+},
+"31": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 72
+},
+"32": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 231
+},
+"33": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 87
+},
+"34": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 255
+},
+"35": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 84
+},
+"36": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 224
+},
+"37": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 88
+},
+"38": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 82
+},
+"39": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 72
+},
+"40": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 132
+},
+"41": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 235
+}
+},
+"uid_vid_00079": {
+"0": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 281
+},
+"2": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 55
+},
+"3": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 265
+},
+"5": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 89
+},
+"6": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 54
+},
+"7": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 85
+},
+"9": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 80
+},
+"10": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 170
+},
+"11": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 91
+},
+"12": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 169
+},
+"13": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 522
+},
+"14": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 47
+},
+"15": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 83
+},
+"16": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 180
+},
+"17": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 337
+},
+"18": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 124
+},
+"19": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 113
+},
+"20": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 85
+},
+"21": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 226
+},
+"22": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 62
+},
+"23": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 63
+},
+"24": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 151
+}
+},
+"uid_vid_00080": {
+"0": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 45
+},
+"1": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 46
+},
+"2": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 24
+},
+"3": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 88
+},
+"4": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 34
+},
+"5": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 69
+},
+"6": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 15
+},
+"7": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 21
+},
+"8": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 25
+},
+"9": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 69
+},
+"10": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 37
+},
+"11": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 75
+},
+"12": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 24
+},
+"13": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 62
+},
+"14": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 26
+},
+"15": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 72
+},
+"16": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 51
+},
+"17": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 27
+},
+"18": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 22
+},
+"19": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 55
+},
+"20": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 51
+},
+"21": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 20
+},
+"22": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 31
+},
+"23": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 51
+},
+"24": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 43
+},
+"25": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 51
+},
+"26": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 43
+},
+"27": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 23
+},
+"28": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 55
+},
+"29": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 32
+},
+"30": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 46
+},
+"31": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 24
+},
+"32": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 56
+},
+"33": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 28
+},
+"34": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 131
+},
+"35": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 55
+},
+"36": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 156
+},
+"37": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 40
+},
+"38": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 79
+},
+"39": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 24
+},
+"40": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 48
+},
+"41": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 83
+},
+"42": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 24
+},
+"43": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 58
+},
+"44": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 35
+},
+"45": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 45
+},
+"46": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 18
+},
+"47": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 52
+},
+"48": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 36
+},
+"49": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 25
+},
+"50": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 57
+},
+"51": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 47
+},
+"53": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 46
+},
+"54": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 95
+},
+"55": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 25
+},
+"56": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 50
+},
+"57": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 32
+},
+"58": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 29
+},
+"59": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 96
+},
+"60": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 19
+},
+"61": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 72
+},
+"62": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 33
+},
+"63": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 27
+},
+"64": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 78
+},
+"66": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 35
+},
+"67": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 106
+},
+"68": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 31
+},
+"69": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 101
+},
+"70": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 34
+},
+"71": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 27
+},
+"72": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 23
+},
+"73": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 60
+},
+"74": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 86
+},
+"75": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 25
+},
+"76": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 72
+},
+"77": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 83
+},
+"78": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 26
+},
+"79": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 35
+},
+"80": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 27
+},
+"81": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 22
+},
+"82": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 43
+}
+},
+"uid_vid_00086": {
+"0": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 62
+},
+"1": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 229
+},
+"2": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 237
+},
+"3": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 66
+},
+"4": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 91
+},
+"5": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 35
+},
+"7": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 66
+},
+"8": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 73
+},
+"9": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 53
+},
+"10": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 73
+},
+"11": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 77
+},
+"12": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 230
+},
+"13": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 267
+},
+"14": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 237
+},
+"15": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 216
+},
+"17": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 283
+},
+"18": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 232
+},
+"19": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 225
+},
+"20": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 59
+},
+"21": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 98
+},
+"22": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 91
+},
+"24": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 130
+},
+"25": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 38
+},
+"26": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 48
+},
+"28": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 40
+},
+"29": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 87
+},
+"30": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 46
+},
+"31": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 27
+},
+"32": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 278
+},
+"33": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 81
+},
+"35": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 239
+},
+"36": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 64
+},
+"37": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 65
+},
+"38": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 66
+},
+"39": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 112
+},
+"40": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 94
+},
+"41": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 85
+},
+"43": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 257
+},
+"44": {
+"label": "man",
+"how": "claude-review",
+"hmax": 273
+},
+"45": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 103
+},
+"46": {
+"label": "man",
+"how": "claude-review",
+"hmax": 102
+},
+"47": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 216
+},
+"49": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 202
+},
+"50": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 12
+},
+"51": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 60
+},
+"52": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 90
+},
+"53": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 77
+},
+"54": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 210
+},
+"55": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 78
+},
+"56": {
+"label": "man",
+"how": "claude-review",
+"hmax": 233
+},
+"57": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 239
+},
+"58": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 225
+},
+"59": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 206
+},
+"60": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 80
+},
+"61": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 53
+},
+"62": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 69
+},
+"63": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 65
+},
+"64": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 66
+},
+"65": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 62
+},
+"66": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 80
+},
+"67": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 222
+},
+"68": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 81
+},
+"69": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 219
+},
+"70": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 39
+},
+"71": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 101
+},
+"72": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 60
+},
+"73": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 12
+},
+"74": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 241
+},
+"75": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 119
+},
+"76": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 87
+},
+"78": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 57
+},
+"79": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 95
+},
+"81": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 74
+},
+"82": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 78
+},
+"83": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 215
+},
+"84": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 101
+},
+"85": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 42
+},
+"86": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 20
+},
+"87": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 142
+},
+"88": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 73
+},
+"89": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 77
+},
+"90": {
+"label": "man",
+"how": "claude-review",
+"hmax": 243
+},
+"91": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 223
+},
+"92": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 87
+},
+"93": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 80
+},
+"95": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 74
+},
+"96": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 15
+},
+"97": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 105
+},
+"98": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 91
+},
+"99": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 55
+},
+"100": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 84
+},
+"101": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 32
+},
+"102": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 71
+},
+"103": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 39
+},
+"104": {
+"label": "man",
+"how": "claude-review",
+"hmax": 275
+},
+"106": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 78
+},
+"107": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 261
+},
+"108": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 69
+},
+"109": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 246
+},
+"110": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 85
+},
+"111": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 89
+},
+"112": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 18
+},
+"113": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 89
+},
+"114": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 34
+},
+"115": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 229
+},
+"116": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 212
+},
+"118": {
+"label": "man",
+"how": "claude-review",
+"hmax": 235
+},
+"119": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 85
+},
+"120": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 72
+},
+"121": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 37
+},
+"122": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 92
+},
+"123": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 92
+},
+"124": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 88
+},
+"125": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 71
+},
+"126": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 278
+},
+"127": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 204
+},
+"128": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 65
+},
+"129": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 82
+},
+"130": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 84
+},
+"131": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 56
+},
+"132": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 58
+},
+"133": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 59
+},
+"134": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 228
+},
+"135": {
+"label": "man",
+"how": "claude-review",
+"hmax": 100
+},
+"136": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 217
+},
+"137": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 233
+},
+"138": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 245
+},
+"139": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 211
+},
+"140": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 230
+},
+"141": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 79
+},
+"142": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 85
+},
+"144": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 78
+},
+"145": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 97
+},
+"146": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 12
+},
+"147": {
+"label": "man",
+"how": "claude-review",
+"hmax": 276
+},
+"148": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 252
+},
+"149": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 30
+},
+"151": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 77
+},
+"152": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 272
+},
+"153": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 215
+},
+"154": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 58
+},
+"155": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 97
+},
+"156": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 73
+},
+"158": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 244
+},
+"160": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 66
+},
+"161": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 62
+},
+"162": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 31
+},
+"163": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 75
+},
+"164": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 83
+},
+"165": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 15
+},
+"166": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 228
+},
+"167": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 232
+},
+"168": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 226
+},
+"169": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 61
+},
+"171": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 76
+},
+"172": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 86
+},
+"173": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 89
+},
+"175": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 60
+},
+"176": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 85
+},
+"177": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 70
+},
+"178": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 41
+},
+"179": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 70
+},
+"180": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 78
+},
+"181": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 75
+},
+"182": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 251
+},
+"183": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 61
+},
+"185": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 33
+},
+"186": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 78
+}
+},
+"uid_vid_00090": {
+"0": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 49
+},
+"1": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 478
+},
+"2": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 414
+},
+"3": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 420
+},
+"4": {
+"label": "unsure",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 413
+},
+"5": {
+"label": "unsure",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 346
+},
+"6": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 61
+},
+"7": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 355
+},
+"8": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 218
+},
+"10": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 267
+},
+"11": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 316
+},
+"12": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 734
+},
+"13": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 171
+},
+"14": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 74
+},
+"15": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 585
+},
+"16": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 283
+},
+"17": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 710
+},
+"18": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 484
+},
+"19": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 550
+},
+"20": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 266
+},
+"21": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 299
+},
+"22": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 283
+},
+"23": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 1047
+},
+"24": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 243
+},
+"25": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 683
+},
+"26": {
+"label": "man",
+"how": "claude-review",
+"hmax": 379
+},
+"27": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 427
+},
+"28": {
+"label": "man",
+"how": "claude-review",
+"hmax": 906
+},
+"29": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 863
+},
+"30": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 893
+},
+"31": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 158
+},
+"32": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 288
+},
+"34": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 539
+},
+"35": {
+"label": "unsure",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 236
+},
+"36": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 47
+},
+"37": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 555
+},
+"38": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 332
+},
+"39": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 684
+},
+"40": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 739
+},
+"41": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 930
+},
+"42": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 630
+},
+"43": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 321
+},
+"44": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 585
+},
+"45": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 512
+},
+"46": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 778
+},
+"47": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 644
+},
+"48": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 225
+},
+"49": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 252
+},
+"50": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 327
+},
+"51": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 45
+},
+"52": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 333
+},
+"53": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 834
+},
+"54": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 93
+},
+"55": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 658
+},
+"56": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 840
+},
+"57": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 713
+},
+"58": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 767
+},
+"59": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 312
+},
+"60": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 561
+},
+"61": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 788
+},
+"62": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 775
+},
+"63": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 886
+},
+"64": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 229
+},
+"65": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 237
+},
+"66": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 89
+},
+"67": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 342
+},
+"68": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 643
+},
+"69": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 649
+},
+"70": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 354
+},
+"71": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 796
+}
+},
+"uid_vid_00098": {
+"0": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 198
+},
+"2": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 126
+},
+"3": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 157
+},
+"4": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 1080
+},
+"6": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 135
+},
+"9": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 313
+},
+"10": {
+"label": "man",
+"how": "claude-review",
+"hmax": 237
+},
+"11": {
+"label": "man",
+"how": "claude-review",
+"hmax": 298
+},
+"14": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 815
+},
+"15": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 458
+},
+"18": {
+"label": "man",
+"how": "claude-review",
+"hmax": 218
+},
+"21": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 33
+},
+"24": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 405
+},
+"25": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 168
+},
+"27": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 183
+},
+"28": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 1080
+},
+"32": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 1080
+},
+"34": {
+"label": "unsure",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 163
+},
+"35": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 178
+},
+"40": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 349
+},
+"43": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 155
+},
+"52": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 687
+},
+"53": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 149
+},
+"56": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 170
+},
+"61": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 162
+},
+"68": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 141
+},
+"75": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 356
+},
+"76": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 164
+},
+"78": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 139
+},
+"79": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 169
+},
+"80": {
+"label": "man",
+"how": "claude-review",
+"hmax": 336
+},
+"83": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 1080
+},
+"88": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 247
+},
+"89": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 153
+},
+"92": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 201
+},
+"93": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 157
+},
+"95": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 1049
+},
+"96": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 95
+},
+"98": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 300
+},
+"101": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 1071
+},
+"102": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 150
+},
+"103": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 361
+},
+"106": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 215
+},
+"107": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 1080
+},
+"110": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 731
+},
+"114": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 1080
+},
+"115": {
+"label": "man",
+"how": "claude-review",
+"hmax": 832
+},
+"117": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 155
+},
+"120": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 691
+},
+"121": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 287
+},
+"123": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 340
+},
+"124": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 194
+},
+"126": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 154
+},
+"130": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 1080
+},
+"132": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 419
+},
+"133": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 567
+},
+"136": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 354
+},
+"139": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 293
+},
+"142": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 147
+},
+"148": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 367
+},
+"151": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 461
+},
+"153": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 867
+},
+"155": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 570
+},
+"159": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 172
+},
+"162": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 440
+},
+"163": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 1080
+},
+"166": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 1009
+},
+"169": {
+"label": "unsure",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 342
+},
+"172": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 369
+},
+"173": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 186
+},
+"174": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 254
+},
+"175": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 558
+},
+"178": {
+"label": "man",
+"how": "claude-review",
+"hmax": 130
+},
+"179": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 160
+},
+"182": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 336
+},
+"186": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 318
+},
+"188": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 659
+},
+"197": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 363
+}
+},
+"uid_vid_00099": {
+"0": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 93
+},
+"1": {
+"label": "unsure",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 290
+},
+"2": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 115
+},
+"3": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 76
+},
+"4": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 106
+},
+"5": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 106
+},
+"6": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 100
+},
+"7": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 105
+},
+"8": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 340
+},
+"9": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 286
+},
+"10": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 314
+},
+"11": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 40
+},
+"12": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 270
+},
+"13": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 39
+},
+"14": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 282
+},
+"15": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 263
+},
+"16": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 98
+},
+"17": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 36
+},
+"18": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 43
+},
+"19": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 309
+},
+"20": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 107
+},
+"21": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 108
+}
+},
+"uid_vid_00100": {
+"0": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 122
+},
+"1": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 94
+},
+"2": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 63
+},
+"3": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 205
+},
+"5": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 119
+},
+"6": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 77
+},
+"8": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 135
+},
+"9": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 98
+},
+"10": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 145
+},
+"11": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 449
+},
+"13": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 272
+},
+"14": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 80
+},
+"15": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 89
+},
+"17": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 132
+},
+"18": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 248
+},
+"19": {
+"label": "man",
+"how": "claude-review",
+"hmax": 359
+},
+"20": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 206
+},
+"21": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 344
+},
+"23": {
+"label": "unsure",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 238
+},
+"24": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 236
+},
+"26": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 107
+},
+"28": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 91
+},
+"29": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 231
+},
+"30": {
+"label": "man",
+"how": "claude-review",
+"hmax": 385
+},
+"31": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 123
+},
+"32": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 150
+}
+},
+"uid_vid_00153": {
+"0": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 85
+},
+"1": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 142
+},
+"2": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 162
+},
+"3": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 461
+},
+"4": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 223
+},
+"5": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 96
+},
+"7": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 67
+},
+"8": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 247
+},
+"10": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 50
+},
+"11": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 51
+},
+"13": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 195
+},
+"16": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 48
+},
+"18": {
+"label": "man",
+"how": "claude-review",
+"hmax": 213
+},
+"19": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 59
+},
+"20": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 261
+},
+"21": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 46
+},
+"22": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 72
+},
+"23": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 40
+},
+"26": {
+"label": "man",
+"how": "claude-review",
+"hmax": 185
+},
+"28": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 115
+},
+"29": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 254
+},
+"30": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 158
+},
+"32": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 179
+},
+"33": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 118
+},
+"34": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 170
+},
+"35": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 42
+},
+"36": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 96
+},
+"37": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 86
+},
+"38": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 218
+},
+"39": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 81
+},
+"42": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 88
+},
+"44": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 44
+},
+"45": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 43
+},
+"47": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 58
+},
+"48": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 239
+},
+"50": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 29
+},
+"51": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 1080
+},
+"52": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 78
+},
+"54": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 55
+},
+"56": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 203
+},
+"58": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 117
+},
+"59": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 48
+},
+"60": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 139
+},
+"61": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 96
+},
+"63": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 105
+},
+"64": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 54
+},
+"65": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 238
+},
+"66": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 121
+},
+"67": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 131
+},
+"68": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 69
+},
+"71": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 49
+},
+"72": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 141
+},
+"73": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 43
+},
+"76": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 136
+},
+"77": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 193
+},
+"79": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 53
+},
+"81": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 221
+},
+"82": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 146
+},
+"83": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 85
+},
+"84": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 165
+},
+"85": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 98
+},
+"87": {
+"label": "man",
+"how": "claude-review",
+"hmax": 177
+},
+"88": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 53
+},
+"89": {
+"label": "man",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 167
+},
+"90": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 43
+},
+"92": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 105
+},
+"93": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 94
+},
+"94": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 1080
+},
+"96": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 52
+},
+"97": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 50
+},
+"98": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 49
+},
+"99": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 52
+},
+"100": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 53
+},
+"101": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 101
+},
+"102": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 75
+},
+"103": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 229
+},
+"104": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 150
+},
+"105": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 52
+},
+"106": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 119
+},
+"107": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 94
+},
+"108": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 55
+},
+"109": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 47
+},
+"110": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 54
+},
+"111": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 63
+},
+"112": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 71
+},
+"113": {
+"label": "man",
+"how": "claude-review",
+"hmax": 123
+},
+"114": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 78
+},
+"115": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 52
+},
+"117": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 40
+},
+"118": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 261
+},
+"120": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 95
+},
+"121": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 52
+},
+"122": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 241
+},
+"123": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 216
+},
+"124": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 57
+},
+"125": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 51
+},
+"127": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 203
+},
+"129": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 81
+}
+},
+"uid_vid_00158": {
+"0": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 588
+},
+"1": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 59
+},
+"2": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 264
+},
+"3": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 43
+},
+"4": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 108
+},
+"5": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 108
+},
+"6": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 652
+},
+"8": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 273
+},
+"9": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 272
+},
+"12": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 42
+},
+"13": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 103
+},
+"14": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 76
+},
+"15": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 311
+},
+"16": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 45
+},
+"17": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 282
+},
+"18": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 279
+},
+"19": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 822
+},
+"20": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 43
+},
+"21": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 606
+},
+"23": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 48
+},
+"24": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 538
+},
+"25": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 286
+},
+"26": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 106
+}
+},
+"uid_vid_00161": {
+"2": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 322
+},
+"3": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 141
+},
+"5": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 84
+},
+"6": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 280
+},
+"7": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 814
+},
+"8": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 620
+},
+"10": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 310
+},
+"11": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 840
+},
+"12": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 960
+},
+"13": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 447
+},
+"14": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 277
+},
+"15": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 101
+},
+"16": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 443
+},
+"17": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 381
+},
+"18": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 1074
+},
+"19": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 958
+},
+"21": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 427
+},
+"22": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 478
+},
+"23": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 174
+},
+"24": {
+"label": "unsure",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 523
+},
+"25": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 1008
+},
+"27": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 951
+},
+"28": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 854
+},
+"30": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 944
+},
+"31": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 698
+},
+"32": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 381
+},
+"33": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 285
+},
+"34": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 672
+},
+"35": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 1080
+},
+"36": {
+"label": "man",
+"how": "claude-review",
+"hmax": 360
+},
+"37": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 412
+},
+"38": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 904
+},
+"40": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 91
+},
+"41": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 106
+},
+"42": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 759
+},
+"43": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 952
+},
+"44": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 173
+},
+"45": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 919
+},
+"46": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 819
+},
+"47": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 100
+},
+"48": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 408
+},
+"49": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 978
+},
+"50": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 702
+},
+"51": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 794
+},
+"52": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 1043
+},
+"54": {
+"label": "man",
+"how": "claude-review",
+"hmax": 424
+},
+"55": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 1065
+},
+"56": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 888
+},
+"57": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 167
+},
+"59": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 69
+},
+"60": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 769
+},
+"61": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 864
+},
+"62": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 81
+},
+"63": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 221
+},
+"64": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 412
+},
+"65": {
+"label": "man",
+"how": "claude-review",
+"hmax": 278
+},
+"66": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 543
+},
+"67": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 340
+},
+"68": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 848
+},
+"69": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 668
+},
+"70": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 853
+},
+"72": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 384
+},
+"73": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 502
+},
+"74": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 407
+},
+"75": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 126
+},
+"77": {
+"label": "unsure",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 388
+},
+"79": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 492
+},
+"80": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 242
+},
+"81": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 125
+},
+"82": {
+"label": "unsure",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 106
+},
+"83": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 341
+},
+"84": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 154
+},
+"85": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 1080
+},
+"86": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 1032
+},
+"87": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 95
+},
+"89": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 916
+},
+"90": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 261
+},
+"91": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 850
+},
+"92": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 874
+},
+"93": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 75
+},
+"94": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 761
+},
+"95": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 211
+},
+"96": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 231
+},
+"97": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 802
+},
+"98": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 100
+},
+"99": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 849
+},
+"100": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 347
+},
+"101": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 285
+},
+"102": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 830
+},
+"103": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 903
+},
+"104": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 181
+},
+"105": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 132
+},
+"106": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 501
+},
+"107": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 837
+},
+"108": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 658
+},
+"109": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 161
+},
+"110": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 643
+},
+"111": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 83
+},
+"112": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 627
+},
+"113": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 100
+},
+"114": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 341
+},
+"115": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 1022
+},
+"116": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 855
+},
+"117": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 381
+},
+"118": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 171
+},
+"119": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 210
+},
+"120": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 1075
+},
+"121": {
+"label": "man",
+"how": "claude-review",
+"hmax": 367
+},
+"123": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 807
+},
+"124": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 388
+},
+"126": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 441
+},
+"127": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 293
+},
+"128": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 457
+},
+"129": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 249
+},
+"130": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 377
+},
+"131": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 947
+}
+},
+"uid_vid_00166": {
+"0": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 68
+},
+"2": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 223
+},
+"3": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 78
+},
+"4": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 204
+},
+"5": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 79
+},
+"6": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 65
+},
+"7": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 150
+},
+"8": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 58
+},
+"9": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 69
+},
+"10": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 66
+},
+"11": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 295
+},
+"12": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 59
+},
+"14": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 96
+},
+"15": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 60
+},
+"16": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 95
+},
+"17": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 305
+},
+"18": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 86
+},
+"19": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 140
+},
+"20": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 90
+},
+"21": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 1080
+},
+"22": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 96
+},
+"23": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 1080
+},
+"24": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 87
+},
+"26": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 340
+},
+"27": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 144
+},
+"28": {
+"label": "man",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 139
+},
+"29": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 93
+},
+"30": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 83
+},
+"31": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 52
+},
+"33": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 138
+},
+"34": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 66
+},
+"35": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 75
+},
+"36": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 459
+},
+"37": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 67
+},
+"38": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 37
+},
+"40": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 108
+},
+"41": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 186
+},
+"42": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 38
+},
+"43": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 98
+},
+"44": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 1080
+},
+"47": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 31
+},
+"49": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 74
+},
+"50": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 201
+},
+"51": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 54
+},
+"52": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 83
+},
+"53": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 81
+},
+"56": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 356
+},
+"57": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 116
+},
+"60": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 76
+},
+"61": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 1080
+},
+"62": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 111
+},
+"63": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 432
+},
+"64": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 55
+},
+"65": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 968
+},
+"67": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 374
+},
+"68": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 134
+},
+"69": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 132
+},
+"70": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 205
+},
+"71": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 63
+},
+"72": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 72
+},
+"73": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 354
+},
+"75": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 109
+},
+"77": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 210
+},
+"78": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 576
+},
+"79": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 235
+},
+"80": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 77
+},
+"81": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 55
+},
+"82": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 71
+},
+"83": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 69
+},
+"84": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 421
+},
+"86": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 115
+},
+"88": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 426
+},
+"89": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 66
+},
+"90": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 81
+},
+"91": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 71
+},
+"93": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 187
+},
+"94": {
+"label": "man",
+"how": "claude-review",
+"hmax": 430
+},
+"95": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 83
+},
+"96": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 90
+},
+"97": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 74
+},
+"99": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 433
+},
+"100": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 60
+}
+},
+"uid_vid_00167": {
+"0": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 55
+},
+"1": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 126
+},
+"2": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 73
+},
+"3": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 221
+},
+"4": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 92
+},
+"5": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 46
+},
+"7": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 158
+},
+"8": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 152
+},
+"9": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 115
+},
+"11": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 72
+},
+"12": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 42
+},
+"13": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 94
+},
+"14": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 185
+},
+"15": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 38
+},
+"16": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 326
+},
+"17": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 14
+},
+"18": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 89
+},
+"19": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 1080
+},
+"20": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 57
+},
+"21": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 54
+},
+"22": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 120
+},
+"24": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 200
+},
+"25": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 80
+},
+"26": {
+"label": "man",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 345
+},
+"27": {
+"label": "unsure",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 103
+},
+"28": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 140
+},
+"29": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 348
+},
+"30": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 98
+},
+"31": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 247
+},
+"32": {
+"label": "man",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 358
+},
+"33": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 41
+},
+"34": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 64
+},
+"35": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 1080
+},
+"36": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 123
+},
+"37": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 211
+},
+"38": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 256
+},
+"39": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 260
+},
+"40": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 90
+},
+"41": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 1080
+},
+"42": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 23
+},
+"43": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 337
+},
+"44": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 54
+},
+"45": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 214
+},
+"46": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 282
+},
+"47": {
+"label": "man",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 1056
+},
+"48": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 188
+},
+"49": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 14
+},
+"50": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 644
+},
+"51": {
+"label": "man",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 272
+},
+"52": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 83
+},
+"53": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 612
+},
+"54": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 223
+},
+"55": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 252
+},
+"57": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 193
+},
+"58": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 49
+},
+"59": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 73
+}
+},
+"uid_vid_00169": {
+"0": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 146
+},
+"1": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 56
+},
+"2": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 340
+},
+"3": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 843
+},
+"4": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 731
+},
+"5": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 83
+},
+"6": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 480
+},
+"7": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 676
+},
+"8": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 32
+},
+"9": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 156
+},
+"10": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 265
+},
+"11": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 585
+},
+"12": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 159
+},
+"13": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 263
+},
+"14": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 166
+},
+"15": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 1080
+},
+"16": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 153
+},
+"17": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 755
+},
+"18": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 126
+},
+"19": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 141
+},
+"20": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 110
+},
+"21": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 155
+},
+"22": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 180
+},
+"23": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 707
+},
+"24": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 24
+},
+"25": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 161
+},
+"26": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 230
+},
+"27": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 105
+},
+"28": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 127
+},
+"29": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 134
+},
+"30": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 41
+},
+"31": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 120
+},
+"32": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 261
+}
+},
+"uid_vid_00172": {
+"0": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 82
+},
+"2": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 193
+},
+"4": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 174
+},
+"5": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 88
+},
+"6": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 853
+},
+"7": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 90
+},
+"8": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 811
+},
+"9": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 129
+},
+"11": {
+"label": "man",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 658
+},
+"12": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 266
+},
+"13": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 34
+},
+"14": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 78
+},
+"15": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 196
+},
+"17": {
+"label": "man",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 243
+},
+"20": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 127
+},
+"21": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 927
+},
+"22": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 112
+},
+"24": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 101
+},
+"26": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 419
+},
+"27": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 88
+},
+"28": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 49
+},
+"29": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 292
+},
+"30": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 226
+},
+"31": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 119
+},
+"32": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 190
+},
+"33": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 282
+},
+"34": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 213
+},
+"35": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 88
+},
+"37": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 119
+},
+"38": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 109
+},
+"40": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 83
+},
+"41": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 108
+},
+"42": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 121
+},
+"45": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 255
+},
+"46": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 59
+},
+"47": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 88
+},
+"48": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 98
+},
+"50": {
+"label": "unsure",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 113
+},
+"51": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 67
+},
+"52": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 62
+},
+"53": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 150
+},
+"55": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 695
+},
+"56": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 169
+},
+"58": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 814
+},
+"59": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 387
+},
+"60": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 92
+},
+"61": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 59
+},
+"62": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 144
+},
+"64": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 31
+},
+"65": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 289
+},
+"67": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 67
+},
+"69": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 173
+}
+},
+"uid_vid_00173": {
+"0": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 812
+},
+"1": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 517
+},
+"2": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 965
+},
+"4": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 882
+},
+"5": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 127
+},
+"6": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 786
+},
+"7": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 133
+},
+"8": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 683
+},
+"9": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 1080
+},
+"10": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 117
+},
+"11": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 390
+},
+"12": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 1079
+},
+"14": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 93
+},
+"15": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 1079
+},
+"16": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 1080
+},
+"17": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 113
+},
+"19": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 153
+},
+"21": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 397
+},
+"22": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 127
+},
+"23": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 1045
+},
+"24": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 142
+},
+"25": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 407
+},
+"26": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 302
+},
+"27": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 115
+},
+"28": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 957
+},
+"29": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 245
+},
+"30": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 99
+},
+"31": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 698
+},
+"32": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 152
+},
+"33": {
+"label": "man",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 580
+},
+"34": {
+"label": "unsure",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 134
+},
+"35": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 917
+},
+"36": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 106
+},
+"37": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 1080
+},
+"39": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 101
+},
+"40": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 441
+},
+"41": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 123
+},
+"42": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 119
+},
+"43": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 241
+},
+"44": {
+"label": "man",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 277
+},
+"45": {
+"label": "man",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 816
+},
+"46": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 480
+},
+"47": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 441
+},
+"48": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 158
+},
+"50": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 138
+},
+"51": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 568
+},
+"52": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 106
+},
+"53": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 432
+},
+"56": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 109
+},
+"57": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 114
+},
+"59": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 102
+},
+"60": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 289
+},
+"61": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 128
+},
+"63": {
+"label": "man",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 355
+}
+},
+"uid_vid_00175": {
+"2": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 364
+},
+"3": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 432
+},
+"4": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 295
+},
+"6": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 317
+},
+"7": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 344
+},
+"8": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 381
+},
+"11": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 306
+},
+"13": {
+"label": "man",
+"how": "claude-review",
+"hmax": 193
+},
+"14": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 443
+},
+"22": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 107
+},
+"24": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 139
+},
+"27": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 421
+},
+"28": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 434
+},
+"29": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 68
+},
+"30": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 90
+},
+"31": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 56
+},
+"32": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 54
+},
+"34": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 73
+},
+"35": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 65
+},
+"36": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 309
+},
+"38": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 183
+},
+"42": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 147
+},
+"43": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 92
+},
+"47": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 100
+},
+"49": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 135
+},
+"51": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 98
+}
+},
+"uid_vid_00178": {
+"1": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 89
+},
+"2": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 1080
+},
+"3": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 151
+},
+"4": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 1080
+},
+"5": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 250
+},
+"7": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 139
+},
+"8": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 141
+},
+"9": {
+"label": "unsure",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 117
+},
+"10": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 55
+},
+"11": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 41
+},
+"13": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 642
+},
+"14": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 163
+},
+"16": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 86
+},
+"18": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 496
+},
+"19": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 158
+},
+"20": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 156
+},
+"21": {
+"label": "man",
+"how": "claude-review",
+"hmax": 292
+},
+"22": {
+"label": "unsure",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 126
+},
+"23": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 898
+},
+"26": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 193
+},
+"27": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 198
+},
+"29": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 217
+},
+"30": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 29
+},
+"31": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 147
+},
+"32": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 82
+},
+"33": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 151
+},
+"35": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 688
+},
+"36": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 939
+},
+"37": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 36
+},
+"38": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 1051
+},
+"39": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 162
+},
+"40": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 1003
+},
+"43": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 179
+},
+"45": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 741
+},
+"46": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 572
+},
+"47": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 313
+},
+"48": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 306
+},
+"49": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 444
+},
+"50": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 135
+},
+"51": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 271
+}
+},
+"uid_vid_00183": {
+"0": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 53
+},
+"1": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 60
+},
+"2": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 76
+},
+"4": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 227
+},
+"6": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 77
+},
+"7": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 33
+},
+"8": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 75
+},
+"9": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 25
+},
+"10": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 66
+},
+"11": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 39
+},
+"12": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 460
+},
+"13": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 26
+},
+"15": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 489
+},
+"16": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 108
+},
+"17": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 64
+},
+"18": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 172
+},
+"19": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 170
+},
+"20": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 96
+},
+"21": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 35
+},
+"22": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 256
+},
+"23": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 510
+},
+"24": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 222
+},
+"25": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 639
+},
+"26": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 71
+},
+"28": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 276
+},
+"29": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 475
+},
+"30": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 139
+},
+"31": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 50
+},
+"32": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 83
+},
+"33": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 65
+},
+"34": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 65
+},
+"35": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 87
+},
+"36": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 38
+},
+"37": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 20
+},
+"38": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 45
+},
+"39": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 119
+},
+"40": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 22
+},
+"41": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 104
+},
+"42": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 30
+},
+"43": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 107
+},
+"44": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 39
+},
+"45": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 37
+},
+"46": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 26
+},
+"47": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 122
+},
+"48": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 115
+},
+"49": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 85
+},
+"50": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 32
+},
+"51": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 218
+},
+"52": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 185
+},
+"53": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 41
+},
+"54": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 59
+},
+"55": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 63
+},
+"56": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 68
+},
+"57": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 21
+},
+"58": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 30
+},
+"59": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 22
+},
+"60": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 62
+},
+"61": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 54
+}
+},
+"uid_vid_00198": {
+"0": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 134
+},
+"1": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 59
+},
+"2": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 61
+},
+"3": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 30
+},
+"4": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 54
+},
+"6": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 370
+},
+"7": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 268
+},
+"9": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 173
+},
+"11": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 60
+},
+"12": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 59
+},
+"13": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 658
+},
+"14": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 475
+},
+"15": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 631
+},
+"16": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 576
+},
+"17": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 57
+},
+"18": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 62
+},
+"19": {
+"label": "man",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 560
+},
+"20": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 237
+},
+"23": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 33
+},
+"25": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 57
+},
+"26": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 610
+},
+"27": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 136
+},
+"28": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 110
+},
+"29": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 74
+},
+"30": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 63
+},
+"32": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 556
+},
+"34": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 31
+},
+"35": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 324
+},
+"36": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 53
+},
+"37": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 112
+},
+"38": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 64
+},
+"40": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 99
+},
+"41": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 79
+},
+"42": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 58
+},
+"44": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 18
+},
+"45": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 267
+},
+"46": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 14
+},
+"47": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 130
+},
+"48": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 192
+},
+"49": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 77
+},
+"50": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 591
+},
+"51": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 56
+},
+"52": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 335
+},
+"53": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 74
+},
+"54": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 76
+},
+"55": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 21
+},
+"56": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 58
+}
+},
+"uid_vid_00205": {
+"1": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 50
+},
+"2": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 90
+},
+"3": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 67
+},
+"4": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 81
+},
+"5": {
+"label": "unsure",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 102
+},
+"6": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 769
+},
+"8": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 74
+},
+"9": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 96
+},
+"10": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 193
+},
+"11": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 117
+},
+"13": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 1074
+},
+"14": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 53
+},
+"15": {
+"label": "man",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 109
+},
+"16": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 237
+},
+"17": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 124
+},
+"18": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 112
+},
+"19": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 54
+},
+"20": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 73
+},
+"21": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 120
+},
+"22": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 63
+},
+"23": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 87
+},
+"24": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 155
+},
+"25": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 135
+},
+"26": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 111
+},
+"27": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 339
+},
+"28": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 92
+},
+"29": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 663
+},
+"30": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 128
+},
+"31": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 86
+},
+"32": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 213
+},
+"34": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 106
+},
+"35": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 90
+},
+"36": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 86
+},
+"37": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 132
+},
+"39": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 88
+},
+"40": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 173
+},
+"41": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 113
+},
+"43": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 1080
+},
+"44": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 96
+},
+"45": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 92
+},
+"46": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 46
+},
+"47": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 148
+},
+"48": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 67
+},
+"49": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 191
+},
+"50": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 82
+},
+"51": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 67
+},
+"52": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 85
+},
+"53": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 117
+},
+"54": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 65
+},
+"56": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 90
+},
+"57": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 233
+},
+"58": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 84
+},
+"59": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 100
+},
+"60": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 123
+},
+"61": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 121
+},
+"62": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 56
+},
+"63": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 33
+},
+"65": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 90
+},
+"66": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 82
+},
+"67": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 170
+},
+"68": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 601
+},
+"69": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 56
+},
+"70": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 57
+},
+"71": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 74
+},
+"72": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 88
+},
+"73": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 197
+},
+"74": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 40
+},
+"75": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 63
+},
+"76": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 112
+},
+"77": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 191
+},
+"78": {
+"label": "man",
+"how": "claude-review",
+"hmax": 200
+},
+"79": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 90
+},
+"80": {
+"label": "man",
+"how": "claude-review",
+"hmax": 104
+},
+"81": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 227
+},
+"82": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 56
+},
+"83": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 38
+},
+"84": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 66
+},
+"86": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 95
+},
+"87": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 89
+},
+"89": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 72
+},
+"91": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 102
+},
+"92": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 215
+},
+"93": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 89
+},
+"95": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 79
+},
+"96": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 102
+},
+"97": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 141
+},
+"98": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 100
+},
+"99": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 123
+},
+"100": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 116
+},
+"101": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 44
+},
+"103": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 106
+},
+"104": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 89
+},
+"105": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 97
+},
+"106": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 96
+},
+"108": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 104
+},
+"109": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 63
+},
+"110": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 95
+},
+"111": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 97
+},
+"112": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 115
+},
+"115": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 327
+},
+"116": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 230
+},
+"117": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 69
+},
+"118": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 101
+},
+"119": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 91
+},
+"120": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 82
+},
+"121": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 49
+},
+"123": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 83
+},
+"124": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 76
+},
+"125": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 85
+},
+"126": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 100
+},
+"127": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 107
+},
+"128": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 224
+},
+"130": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 117
+},
+"131": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 102
+},
+"133": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 105
+},
+"134": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 16
+},
+"135": {
+"label": "man",
+"how": "claude-review",
+"hmax": 166
+},
+"137": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 70
+},
+"138": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 46
+},
+"139": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 82
+},
+"140": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 27
+},
+"141": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 109
+},
+"142": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 83
+},
+"143": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 76
+},
+"144": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 106
+},
+"145": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 65
+},
+"147": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 137
+},
+"148": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 105
+},
+"149": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 116
+},
+"150": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 69
+},
+"151": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 99
+},
+"152": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 50
+}
+},
+"uid_vid_00207": {
+"1": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 137
+},
+"3": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 59
+},
+"4": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 54
+},
+"5": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 188
+},
+"6": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 220
+},
+"7": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 145
+},
+"8": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 178
+},
+"9": {
+"label": "man",
+"how": "claude-review",
+"hmax": 159
+},
+"10": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 293
+},
+"11": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 134
+},
+"13": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 222
+},
+"14": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 36
+},
+"16": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 249
+},
+"18": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 110
+},
+"20": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 269
+},
+"21": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 264
+},
+"22": {
+"label": "man",
+"how": "claude-review",
+"hmax": 202
+},
+"23": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 186
+},
+"24": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 202
+},
+"26": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 244
+},
+"27": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 309
+},
+"31": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 133
+},
+"32": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 357
+},
+"33": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 248
+},
+"36": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 149
+},
+"40": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 317
+},
+"41": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 179
+},
+"42": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 160
+},
+"43": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 258
+},
+"44": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 71
+},
+"47": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 225
+},
+"49": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 197
+},
+"50": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 60
+}
+},
+"uid_vid_00212": {
+"0": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 102
+},
+"1": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 61
+},
+"2": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 201
+},
+"3": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 233
+},
+"4": {
+"label": "man",
+"how": "claude-review",
+"hmax": 115
+},
+"5": {
+"label": "man",
+"how": "claude-review",
+"hmax": 147
+},
+"6": {
+"label": "man",
+"how": "claude-review",
+"hmax": 157
+},
+"7": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 77
+},
+"8": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 98
+},
+"9": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 88
+},
+"11": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 77
+},
+"12": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 72
+},
+"13": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 90
+},
+"14": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 92
+},
+"15": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 84
+},
+"16": {
+"label": "man",
+"how": "claude-review",
+"hmax": 114
+},
+"17": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 140
+},
+"18": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 167
+},
+"19": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 236
+},
+"20": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 106
+},
+"22": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 125
+},
+"23": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 170
+},
+"24": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 106
+},
+"25": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 217
+},
+"26": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 67
+},
+"27": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 62
+},
+"28": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 100
+}
+},
+"uid_vid_00218": {
+"0": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 94
+},
+"2": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 81
+},
+"7": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 1035
+},
+"8": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 277
+},
+"10": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 146
+},
+"11": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 624
+},
+"12": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 148
+},
+"13": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 271
+},
+"15": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 129
+},
+"16": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 277
+},
+"18": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 320
+},
+"19": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 335
+},
+"20": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 393
+},
+"21": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 236
+},
+"23": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 287
+},
+"25": {
+"label": "man",
+"how": "claude-review",
+"hmax": 228
+},
+"28": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 238
+},
+"29": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 137
+},
+"36": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 382
+},
+"38": {
+"label": "man",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 442
+},
+"39": {
+"label": "man",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 392
+},
+"40": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 84
+},
+"41": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 396
+},
+"42": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 274
+},
+"43": {
+"label": "unsure",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 451
+},
+"44": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 76
+},
+"46": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 72
+},
+"47": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 67
+},
+"48": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 361
+},
+"52": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 187
+},
+"53": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 353
+},
+"55": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 486
+},
+"56": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 353
+},
+"59": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 338
+},
+"60": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 210
+},
+"61": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 317
+},
+"62": {
+"label": "man",
+"how": "claude-review",
+"hmax": 135
+},
+"63": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 153
+},
+"64": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 132
+},
+"65": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 76
+},
+"66": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 212
+}
+},
+"uid_vid_00221": {
+"5": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 56
+},
+"6": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 335
+},
+"7": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 150
+},
+"9": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 318
+},
+"10": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 65
+},
+"11": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 62
+},
+"13": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 148
+},
+"16": {
+"label": "man",
+"how": "claude-review",
+"hmax": 226
+},
+"20": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 58
+},
+"21": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 350
+},
+"22": {
+"label": "woman",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 135
+},
+"24": {
+"label": "man",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 345
+},
+"25": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 266
+},
+"26": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 452
+},
+"27": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 153
+},
+"28": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 386
+},
+"29": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 118
+},
+"30": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 335
+},
+"31": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 319
+},
+"33": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 56
+},
+"35": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 50
+},
+"39": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 69
+},
+"41": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 347
+},
+"42": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 158
+},
+"44": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 365
+},
+"46": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 56
+},
+"48": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 69
+},
+"49": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 359
+},
+"51": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 59
+},
+"53": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 183
+},
+"56": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 298
+},
+"57": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 131
+},
+"61": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 38
+},
+"63": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 215
+},
+"64": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 32
+},
+"66": {
+"label": "man",
+"how": "claude-review",
+"hmax": 151
+},
+"68": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 396
+},
+"74": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 110
+},
+"75": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 241
+},
+"76": {
+"label": "man",
+"how": "claude-review",
+"hmax": 249
+},
+"78": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 37
+},
+"79": {
+"label": "man",
+"how": "claude-review",
+"hmax": 108
+},
+"81": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 98
+},
+"82": {
+"label": "man",
+"how": "claude-review",
+"hmax": 139
+},
+"84": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 360
+},
+"86": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 370
+},
+"89": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 353
+},
+"90": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 339
+}
+},
+"uid_vid_00228": {
+"0": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 462
+},
+"1": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 469
+},
+"2": {
+"label": "man",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 215
+},
+"3": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 42
+},
+"4": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 56
+},
+"5": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 178
+},
+"6": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 220
+},
+"7": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 93
+},
+"8": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 83
+},
+"9": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 83
+},
+"10": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 79
+},
+"11": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 264
+},
+"12": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 146
+},
+"13": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 229
+},
+"14": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 54
+},
+"15": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 632
+},
+"16": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 165
+},
+"17": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 87
+},
+"18": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 55
+},
+"19": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 48
+},
+"20": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 86
+},
+"21": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 124
+},
+"22": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 64
+},
+"23": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 52
+},
+"24": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 50
+},
+"25": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 49
+},
+"26": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 787
+},
+"27": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 55
+},
+"29": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 94
+},
+"30": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 55
+},
+"31": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 182
+},
+"32": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 237
+},
+"35": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 66
+},
+"36": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 100
+},
+"37": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 54
+},
+"38": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 83
+},
+"39": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 186
+},
+"40": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 62
+},
+"41": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 34
+},
+"42": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 70
+},
+"44": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 77
+},
+"45": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 72
+},
+"46": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 291
+},
+"47": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 73
+},
+"48": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 778
+},
+"49": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 252
+},
+"50": {
+"label": "man",
+"how": "claude-review",
+"hmax": 232
+},
+"51": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 98
+},
+"52": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 1076
+},
+"53": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 228
+},
+"54": {
+"label": "man",
+"how": "qwen+mivolo-agree+checked",
+"hmax": 248
+},
+"55": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 61
+},
+"57": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 238
+},
+"58": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 32
+},
+"59": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 53
+},
+"60": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 69
+},
+"61": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 93
+},
+"62": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 70
+},
+"63": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 92
+},
+"64": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 62
+},
+"65": {
+"label": "unsure",
+"how": "claude-review",
+"hmax": 100
+},
+"66": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 106
+},
+"67": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 37
+},
+"68": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 202
+},
+"69": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 288
+},
+"70": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 106
+},
+"71": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 83
+},
+"72": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 76
+},
+"73": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 82
+},
+"74": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 48
+},
+"75": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 440
+},
+"76": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 50
+},
+"77": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 55
+},
+"78": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 62
+},
+"79": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 487
+},
+"80": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 38
+},
+"81": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 92
+},
+"82": {
+"label": "man",
+"how": "qwen+mivolo-agree",
+"hmax": 785
+},
+"83": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 45
+},
+"84": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 218
+},
+"86": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 121
+},
+"87": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 67
+},
+"88": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 86
+},
+"89": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 46
+},
+"90": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 641
+},
+"91": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 244
+},
+"92": {
+"label": "unsure",
+"how": "too-small",
+"hmax": 32
+},
+"93": {
+"label": "woman",
+"how": "claude-review",
+"hmax": 100
+},
+"94": {
+"label": "woman",
+"how": "qwen+mivolo-agree",
+"hmax": 127
+}
+}
+}

@@ -1,0 +1,27 @@
+{
+  "machine": "Apple M4 (10-core CPU, 8-core GPU), 16 GB, Chromium 156 (Claude desktop browser pane), ONNX Runtime Web 1.31.1",
+  "note": "median session.run latency (model only) unless stated; WASM is multi-threaded (cross-origin isolated, 10 threads); idle machine",
+  "webgpu_ms": {
+    "dfine-s_640": 51.9, "dfine-s_512": 37.3, "dfine-s_416": 30.7,
+    "dfine-n_640": 28.6, "dfine-n_512": 21.8, "dfine-n_416": 19.2,
+    "tinyclip39m_fp16_b1": 19.3, "tinyclip39m_fp32_b1": 28.8, "tinyclip39m_fp16_b8": 107.0,
+    "tinyclip8m_fp16_b1": 13.3, "tinyclip8m_fp32_b1": 13.6, "tinyclip8m_fp16_b8": 33.4
+  },
+  "wasm_ms": {
+    "dfine-s_640": 155.3, "dfine-s_416": 87.0, "dfine-n_640": 55.8, "dfine-n_416": 32.8,
+    "tinyclip8m_fp32_b1": 24.9, "tinyclip39m_int8_b1": 91.6
+  },
+  "end_to_end_webgpu": {
+    "description": "web/demo.html on a 720p PersonPath22 street clip, 10 FPS sampling, classify each track every 5 processed frames, detector threshold 0.4, 150 frames",
+    "dfine-s_640 + tinyclip39m_fp16": {"mean_ms": 92.9, "median_ms": 55.1, "p90_ms": 236.9, "fps_mean": 10.8, "clf_calls_per_frame": 2.6, "tracks": 13},
+    "dfine-n_512 + tinyclip39m_fp16": {"mean_ms": 54.0, "median_ms": 28.7, "p90_ms": 154.4, "fps_mean": 18.5, "clf_calls_per_frame": 1.8, "tracks": 9},
+    "dfine-n_416 + tinyclip8m_fp16": {"mean_ms": 28.9, "median_ms": 21.5, "p90_ms": 56.3, "fps_mean": 34.6, "clf_calls_per_frame": 1.2, "tracks": 6}
+  },
+  "d022_2026-12-19": {
+    "description": "after D-022: retrained classifiers, new matching and evidence weights in web/demo.html; same clip and settings",
+    "webgpu_ms": {"dfine-s_640": 47.5, "dfine-s_800": 70.8},
+    "dfine-s_800 + tinyclip39m_ft4_fp16": {"mean_ms": 113.9, "median_ms": 76.1, "p90_ms": 263.0, "fps_mean": 8.8, "clf_calls_per_frame": 2.8, "tracks": 14},
+    "dfine-s_640 + tinyclip39m_ft4_fp16": {"mean_ms": 88.9, "median_ms": 53.2, "p90_ms": 226.5, "fps_mean": 11.2, "clf_calls_per_frame": 2.6, "tracks": 13},
+    "dfine-n_416 + tinyclip8m_ft6_fp16": {"mean_ms": 28.5, "median_ms": 20.6, "p90_ms": 56.8, "fps_mean": 35.1, "clf_calls_per_frame": 1.2, "tracks": 6}
+  }
+}

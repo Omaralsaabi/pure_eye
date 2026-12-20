@@ -1,0 +1,330 @@
+{
+ "dfine-n+pe-tinyclip39m_mlp": {
+  "man": {
+   "ap50": 76.1,
+   "ci95": [
+    74.2,
+    77.7
+   ],
+   "ours_minus_this_ci95": [
+    5.6,
+    7.6
+   ]
+  },
+  "woman": {
+   "ap50": 76.5,
+   "ci95": [
+    73.5,
+    79.1
+   ],
+   "ours_minus_this_ci95": [
+    2.1,
+    5.0
+   ]
+  }
+ },
+ "dfine-n+pe-tinyclip8m_ft6": {
+  "man": {
+   "ap50": 70.5,
+   "ci95": [
+    68.7,
+    72.2
+   ],
+   "ours_minus_this_ci95": [
+    10.7,
+    13.4
+   ]
+  },
+  "woman": {
+   "ap50": 69.6,
+   "ci95": [
+    67.0,
+    72.3
+   ],
+   "ours_minus_this_ci95": [
+    8.8,
+    11.7
+   ]
+  }
+ },
+ "dfine-n+pe-tinyclip8m_mlp": {
+  "man": {
+   "ap50": 65.1,
+   "ci95": [
+    63.2,
+    67.3
+   ],
+   "ours_minus_this_ci95": [
+    16.0,
+    18.9
+   ]
+  },
+  "woman": {
+   "ap50": 68.2,
+   "ci95": [
+    65.4,
+    71.0
+   ],
+   "ours_minus_this_ci95": [
+    10.1,
+    13.2
+   ]
+  }
+ },
+ "dfine-n+siglip2-zeroshot": {
+  "man": {
+   "ap50": 77.2,
+   "ci95": [
+    75.4,
+    78.7
+   ],
+   "ours_minus_this_ci95": [
+    4.2,
+    6.9
+   ]
+  },
+  "woman": {
+   "ap50": 78.3,
+   "ci95": [
+    75.2,
+    81.1
+   ],
+   "ours_minus_this_ci95": [
+    0.3,
+    3.3
+   ]
+  }
+ },
+ "dfine-s+pe-tinyclip39m_ft4": {
+  "man": {
+   "ap50": 82.8,
+   "ci95": [
+    81.2,
+    84.4
+   ],
+   "ours_minus_this_ci95": [
+    -0.8,
+    0.4
+   ]
+  },
+  "woman": {
+   "ap50": 78.9,
+   "ci95": [
+    76.2,
+    81.5
+   ],
+   "ours_minus_this_ci95": [
+    0.3,
+    2.0
+   ]
+  }
+ },
+ "dfine-s+pe-tinyclip39m_mlp": {
+  "man": {
+   "ap50": 78.4,
+   "ci95": [
+    76.6,
+    80.0
+   ],
+   "ours_minus_this_ci95": [
+    3.3,
+    5.3
+   ]
+  },
+  "woman": {
+   "ap50": 78.2,
+   "ci95": [
+    75.6,
+    80.9
+   ],
+   "ours_minus_this_ci95": [
+    0.5,
+    2.9
+   ]
+  }
+ },
+ "dfine-s@800+pe-tinyclip39m_ft4": {
+  "man": {
+   "ap50": 82.6,
+   "ci95": [
+    81.1,
+    84.1
+   ]
+  },
+  "woman": {
+   "ap50": 80.0,
+   "ci95": [
+    77.9,
+    82.1
+   ]
+  }
+ },
+ "rfdetr-medium+fairface-res34": {
+  "man": {
+   "ap50": 56.9,
+   "ci95": [
+    55.0,
+    59.2
+   ],
+   "ours_minus_this_ci95": [
+    23.4,
+    27.7
+   ]
+  },
+  "woman": {
+   "ap50": 42.8,
+   "ci95": [
+    40.1,
+    45.4
+   ],
+   "ours_minus_this_ci95": [
+    35.1,
+    39.3
+   ]
+  }
+ },
+ "rfdetr-medium+openvino-0238": {
+  "man": {
+   "ap50": 27.2,
+   "ci95": [
+    25.2,
+    29.1
+   ],
+   "ours_minus_this_ci95": [
+    53.2,
+    57.6
+   ]
+  },
+  "woman": {
+   "ap50": 46.1,
+   "ci95": [
+    44.0,
+    49.1
+   ],
+   "ours_minus_this_ci95": [
+    31.4,
+    35.8
+   ]
+  }
+ },
+ "rfdetr-medium+pe-tinyclip39m_mlp": {
+  "man": {
+   "ap50": 78.9,
+   "ci95": [
+    77.3,
+    80.6
+   ],
+   "ours_minus_this_ci95": [
+    2.5,
+    4.6
+   ]
+  },
+  "woman": {
+   "ap50": 79.0,
+   "ci95": [
+    76.4,
+    81.6
+   ],
+   "ours_minus_this_ci95": [
+    -0.4,
+    2.3
+   ]
+  }
+ },
+ "rfdetr-medium+pe-tinyclip8m_mlp": {
+  "man": {
+   "ap50": 68.1,
+   "ci95": [
+    66.1,
+    69.9
+   ],
+   "ours_minus_this_ci95": [
+    12.8,
+    16.0
+   ]
+  },
+  "woman": {
+   "ap50": 70.0,
+   "ci95": [
+    67.3,
+    72.8
+   ],
+   "ours_minus_this_ci95": [
+    8.3,
+    11.5
+   ]
+  }
+ },
+ "rfdetr-medium+siglip2-zeroshot": {
+  "man": {
+   "ap50": 78.8,
+   "ci95": [
+    77.3,
+    80.3
+   ],
+   "ours_minus_this_ci95": [
+    2.4,
+    5.1
+   ]
+  },
+  "woman": {
+   "ap50": 80.6,
+   "ci95": [
+    77.6,
+    83.2
+   ],
+   "ours_minus_this_ci95": [
+    -1.9,
+    1.0
+   ]
+  }
+ },
+ "yolov8s-oiv7": {
+  "man": {
+   "ap50": 75.4,
+   "ci95": [
+    74.0,
+    77.6
+   ],
+   "ours_minus_this_ci95": [
+    5.1,
+    8.7
+   ]
+  },
+  "woman": {
+   "ap50": 68.1,
+   "ci95": [
+    65.5,
+    70.4
+   ],
+   "ours_minus_this_ci95": [
+    10.1,
+    14.0
+   ]
+  }
+ },
+ "yolov8x-oiv7": {
+  "man": {
+   "ap50": 79.8,
+   "ci95": [
+    77.7,
+    81.2
+   ],
+   "ours_minus_this_ci95": [
+    1.2,
+    5.1
+   ]
+  },
+  "woman": {
+   "ap50": 75.0,
+   "ci95": [
+    73.3,
+    77.2
+   ],
+   "ours_minus_this_ci95": [
+    2.9,
+    6.7
+   ]
+  }
+ }
+}

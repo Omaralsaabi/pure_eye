@@ -1,0 +1,54 @@
+# Python
+.venv/
+/envs/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.egg-info/
+
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+
+# Editor, assistant and system files of one machine
+.vscode/
+.idea/
+.claude/
+.DS_Store
+*.log
+
+# Internal working documents, kept on disk but not published.
+# The public ones are README, docs/MODEL_CARD.md and docs/benchmark-report.pdf.
+/docs/DECISIONS.md
+/docs/REPORT.md
+/docs/research/
+
+# One-off job queues written for one machine
+/scripts/queue_*.sh
+/scripts/run_*_queue.sh
+/scripts/run_followup_tier1.sh
+/scripts/run_light_tier1.sh
+
+# Large artifacts (re-creatable with scripts/)
+# Anchored with a leading slash: without it these also hid src/pure_eye/data and src/pure_eye/models
+/data/
+/models/
+/runs/
+/web/models/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.zip
+*.tar
+*.mp4
+*.webm
+
+# Keep result summaries (small JSON/MD/PNG)
+!results/
+
+third_party/

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>pure_eye · pipeline latency under equal conditions</title>
+<style>body { font: 14px/1.5 system-ui, sans-serif; margin: 2rem; max-width: 60rem; } pre { background: #f4f4f4; padding: 1rem; white-space: pre-wrap; }</style>
+</head>
+<body>
+<h1>Pipeline latency under equal conditions</h1>
+<p>Every pipeline runs in the same engine (ONNX Runtime Web), precision (FP32) and machine. One measurement is one video
+frame: the detector, then the gender classifier on N person crops as one batch, including copying inputs to and outputs from
+the device. Video decoding, resizing and cropping are left out. Pipelines take turns over several rounds, so heat and
+background load affect all of them alike. Parameters: <code>ep=webgpu|wasm</code>, <code>people=1,5,10,20</code>,
+<code>iters</code>, <code>warm</code>, <code>rounds</code>, <code>cool</code> (seconds of pause before each pipeline), <code>only=id,id</code>, <code>save=name</code>.</p>
+<pre id="status">starting…</pre>
+<script type="module">
+import * as ort from "./node_modules/onnxruntime-web/dist/ort.webgpu.min.mjs";
+const q = new URLSearchParams(location.search);
+const ep = q.get("ep") || "webgpu", iters = +(q.get("iters") || 60), warm = +(q.get("warm") || 8), rounds = +(q.get("rounds") || 3), cool = +(q.get("cool") || 0);
+const people = (q.get("people") || "1,5,10,20").split(",").map(Number);
+ort.env.wasm.numThreads = +(q.get("threads") || navigator.hardwareConcurrency || 4);
+ort.env.wasm.wasmPaths = new URL("./node_modules/onnxruntime-web/dist/", location.href).href;
+const M = {
+  dfs800: ["models/dfine-s_800.onnx", "images", 3, 800, 800], dfs640: ["models/dfine-s_640.onnx", "images", 3, 640, 640],
+  dfn640: ["models/dfine-n_640.onnx", "images", 3, 640, 640], rfm: ["models/bench/rfdetr-m_576.onnx", "input", 3, 576, 576],
+  y8x: ["models/bench/yolov8x-oiv7_640_person.onnx", "images", 3, 640, 640], y8s: ["models/bench/yolov8s-oiv7_640_person.onnx", "images", 3, 640, 640],
+  yunet: ["models/bench/yunet_640.onnx", "input", 3, 640, 640], tc39: ["models/tinyclip39m_ft4.onnx", "crops", 3, 224, 224],
+  tc8: ["models/tinyclip8m_ft6.onnx", "crops", 3, 224, 224], siglip: ["models/bench/siglip2-b16.onnx", "input", 3, 224, 224],
+  fairface: ["models/bench/fairface-res34.onnx", "input", 3, 224, 224], ov: ["models/bench/openvino-0238.onnx", "input", 3, 160, 80],
+};
+const PIPE = [
+  ["pure_eye-800", ["dfs800"], "tc39"], ["pure_eye-640", ["dfs640"], "tc39"], ["pure_eye-lite", ["dfn640"], "tc8"],
+  ["rfdetr-siglip2", ["rfm"], "siglip"], ["dfine-n-siglip2", ["dfn640"], "siglip"], ["yolov8x", ["y8x"], null],
+  ["yolov8s", ["y8s"], null], ["rfdetr-fairface", ["rfm", "yunet"], "fairface"], ["rfdetr-openvino", ["rfm"], "ov"],
+].filter((p) => !q.get("only") || q.get("only").split(",").includes(p[0]));
+const noise = new Float32Array(20 * 3 * 224 * 224);
+for (let i = 0; i < noise.length; i++) noise[i] = Math.random();
+const input = (k, n) => {
+  const [, name, c, h, w] = M[k], f = { [name]: new ort.Tensor("float32", noise.subarray(0, n * c * h * w), [n, c, h, w]) };
+  if (k.startsWith("df")) f.orig_target_sizes = new ort.Tensor("int64", BigInt64Array.from([1280n, 720n]), [1, 2]);
+  return f;
+};
+async function run(s, k, n) {
+  const o = await s.run(input(k, n));
+  for (const name of s.outputNames) { await o[name].getData(); o[name].dispose?.(); }
+}
+const quant = (a, p) => { const s = [...a].sort((x, y) => x - y); return s[Math.min(s.length - 1, Math.floor(s.length * p))]; };
+const status = document.getElementById("status");
+const gpu = ep === "webgpu" ? await navigator.gpu.requestAdapter() : null;
+const out = { ep, precision: "fp32", iters, warm, rounds, cool, threads: ort.env.wasm.numThreads, ort: ort.env.versions?.web, userAgent: navigator.userAgent,
+  gpu: gpu?.info ? { vendor: gpu.info.vendor, architecture: gpu.info.architecture } : null, started: new Date().toISOString(), hidden: 0, runs: [], errors: [] };
+document.addEventListener("visibilitychange", () => { if (document.hidden) out.hidden++; });
+const save = () => q.get("save") && fetch(`/save/${q.get("save")}`, { method: "POST", body: JSON.stringify(out) });
+for (let r = 0; r < rounds; r++) {
+  const order = PIPE.map((_, i) => PIPE[(i + r * 4) % PIPE.length]);
+  for (const [id, dets, clf] of order) {
+    status.textContent = `round ${r + 1}/${rounds}: ${id}\n\n` + JSON.stringify(out.runs.slice(-12), null, 0);
+    if (cool) await fetch(`/wait/${cool}`);
+    const S = {};
+    try {
+      for (const k of [...dets, ...(clf ? [clf] : [])]) S[k] = await ort.InferenceSession.create(M[k][0], { executionProviders: [ep], graphOptimizationLevel: "all" });
+      for (const n of clf ? people : [0]) {
+        const t = [], d = [];
+        for (let i = -warm; i < iters; i++) {
+          const t0 = performance.now();
+          for (const k of dets) await run(S[k], k, 1);
+          const t1 = performance.now();
+          if (clf) await run(S[clf], clf, n);
+          if (i >= 0) { t.push(performance.now() - t0); d.push(t1 - t0); }
+        }
+        out.runs.push({ id, round: r, people: n, median: +quant(t, 0.5).toFixed(2), p90: +quant(t, 0.9).toFixed(2), detector: +quant(d, 0.5).toFixed(2) });
+      }
+    } catch (e) { out.errors.push({ id, round: r, error: String(e).slice(0, 400) }); }
+    for (const s of Object.values(S)) await s.release();
+    await save();
+  }
+}
+out.finished = new Date().toISOString();
+await save();
+status.textContent = "FINISHED\n" + JSON.stringify(out, null, 1);
+</script>
+</body>
+</html>

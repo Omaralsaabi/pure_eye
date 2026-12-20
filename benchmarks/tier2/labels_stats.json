@@ -1,0 +1,17 @@
+{
+ "spot_checked": 96,
+ "spot_confirmed": 68,
+ "decidable": 70,
+ "decidable_correct": 68,
+ "counts": {
+  "woman|qwen+mivolo-agree": 423,
+  "unsure|claude-review": 190,
+  "man|qwen+mivolo-agree": 366,
+  "man|claude-review": 59,
+  "woman|claude-review": 67,
+  "man|qwen+mivolo-agree+checked": 32,
+  "unsure|qwen+mivolo-agree+checked": 26,
+  "woman|qwen+mivolo-agree+checked": 38,
+  "unsure|too-small": 703
+ }
+}

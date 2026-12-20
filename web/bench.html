@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>pure_eye · browser latency benchmark</title>
+<style>
+  body { font: 14px/1.5 system-ui, sans-serif; margin: 2rem; max-width: 60rem; }
+  pre { background: #f4f4f4; padding: 1rem; white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<h1>pure_eye browser latency benchmark</h1>
+<p>Runs each ONNX model with ONNX Runtime Web on the chosen backend and reports the median
+latency of <code>session.run</code> (model only; pre/post-processing excluded).
+Query parameters: <code>models=a.onnx,b.onnx</code>, <code>ep=webgpu|wasm</code>,
+<code>iters=50</code>, <code>batch=1</code> (classifier batch), <code>shape=8x3x224x224</code> (explicit input shape).</p>
+<pre id="result">running…</pre>
+<script type="module">
+import * as ort from "./node_modules/onnxruntime-web/dist/ort.webgpu.min.mjs";
+
+const q = new URLSearchParams(location.search);
+const models = (q.get("models") || "models/detector.onnx").split(",");
+const ep = q.get("ep") || "webgpu";
+const iters = +(q.get("iters") || 50);
+const batch = +(q.get("batch") || 1);
+const shapeOverride = q.get("shape") ? q.get("shape").split("x").map(Number) : null; // e.g. 8x3x224x224
+ort.env.wasm.numThreads = navigator.hardwareConcurrency || 4;
+ort.env.wasm.wasmPaths = new URL("./node_modules/onnxruntime-web/dist/", location.href).href;
+
+function feedsFor(session) {
+  const feeds = {};
+  for (const name of session.inputNames) {
+    const meta = session.inputMetadata?.find?.((m) => m.name === name) || session.inputMetadata?.[name];
+    let shape = shapeOverride || (meta?.shape || [1, 3, 640, 640]).map((d) => (typeof d === "number" && d > 0 ? d : batch));
+    const type = meta?.type || "float32";
+    if (/size/i.test(name)) {
+      feeds[name] = new ort.Tensor("int64", BigInt64Array.from([640n, 640n]), [1, 2]);
+      continue;
+    }
+    const n = shape.reduce((a, b) => a * b, 1);
+    const data = new Float32Array(n);
+    for (let i = 0; i < n; i++) data[i] = Math.random();
+    feeds[name] = new ort.Tensor(type === "float16" ? "float32" : "float32", data, shape);
+  }
+  return feeds;
+}
+
+const out = { ep, iters, batch, userAgent: navigator.userAgent, gpu: !!navigator.gpu, results: [] };
+for (const m of models) {
+  const r = { model: m };
+  try {
+    const t0 = performance.now();
+    const s = await ort.InferenceSession.create(m, { executionProviders: [ep], graphOptimizationLevel: "all" });
+    r.load_ms = +(performance.now() - t0).toFixed(1);
+    const feeds = feedsFor(s);
+    for (let i = 0; i < 5; i++) await s.run(feeds); // warm-up (shader compilation)
+    const ts = [];
+    for (let i = 0; i < iters; i++) {
+      const t = performance.now();
+      const o = await s.run(feeds);
+      // make sure GPU work is finished: read one output
+      await o[s.outputNames[0]].getData?.();
+      ts.push(performance.now() - t);
+    }
+    ts.sort((a, b) => a - b);
+    r.median_ms = +ts[Math.floor(ts.length / 2)].toFixed(2);
+    r.p90_ms = +ts[Math.floor(ts.length * 0.9)].toFixed(2);
+    r.inputs = s.inputNames;
+  } catch (e) {
+    r.error = String(e);
+  }
+  out.results.push(r);
+}
+document.getElementById("result").textContent = JSON.stringify(out, null, 2);
+</script>
+</body>
+</html>
